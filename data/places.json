@@ -1,5 +1,5 @@
 {
-"built": "2026-11-26T13:38Z",
+"built": "2026-11-26T16:23Z",
 "hero": {
 "v": "qzvhlTkaGjM",
 "s": 420,
@@ -40,6 +40,12 @@
 "for": [],
 "photos": [
 {
+"src": "https://i.ytimg.com/vi/3DO7stfJzwk/maxres3.jpg",
+"credit": "still from Taiwan News on YouTube",
+"link": "https://www.youtube.com/watch?v=3DO7stfJzwk",
+"kind": "frame"
+},
+{
 "src": "img/xinyi-xmas-k1.jpg",
 "credit": "midnightbreakfastcafe, CC BY 2.0",
 "link": "https://commons.wikimedia.org/wiki/File:%22Welcome_to_Taipei_2022._Hope_for_World_Peace.%22.jpg",
@@ -50,12 +56,6 @@
 "credit": "fullfen666, CC BY-SA 2.0",
 "link": "https://commons.wikimedia.org/wiki/File:%E3%80%90%E5%8F%B0%E5%8C%97%E6%99%AF%E9%BB%9E%E3%80%82101%E8%80%B6%E8%AA%95%E5%9F%8E%E3%80%91_(30646037903).jpg",
 "kind": "commons"
-},
-{
-"src": "https://i.ytimg.com/vi/3DO7stfJzwk/maxres3.jpg",
-"credit": "still from Taiwan News on YouTube",
-"link": "https://www.youtube.com/watch?v=3DO7stfJzwk",
-"kind": "frame"
 }
 ],
 "video": {
@@ -98,6 +98,18 @@
 "for": [],
 "photos": [
 {
+"src": "https://i.ytimg.com/vi/sQAhV5BMDE0/maxres3.jpg",
+"credit": "still from 聖誕光臨天堂 ChristmasParadise on YouTube",
+"link": "https://www.youtube.com/watch?v=sQAhV5BMDE0",
+"kind": "frame"
+},
+{
+"src": "https://i.ytimg.com/vi/sQAhV5BMDE0/maxres1.jpg",
+"credit": "still from 聖誕光臨天堂 ChristmasParadise on YouTube",
+"link": "https://www.youtube.com/watch?v=sQAhV5BMDE0",
+"kind": "frame"
+},
+{
 "src": "img/paradise-road-3.jpg",
 "credit": "Solomon203, CC BY-SA 4.0",
 "link": "https://commons.wikimedia.org/wiki/File:Holy_Family_Catholic_Church_Taipei_face_20190217.jpg",
@@ -110,7 +122,13 @@
 "kind": "commons"
 }
 ],
-"video": null
+"video": {
+"v": "sQAhV5BMDE0",
+"s": 0,
+"t": "2021聖誕光臨天堂｜天主教台北聖家堂教堂介紹",
+"c": "聖誕光臨天堂 ChristmasParadise",
+"note": ""
+}
 },
 {
 "id": "christmasland",
@@ -1139,6 +1157,12 @@
 "for": [],
 "photos": [
 {
+"src": "https://i.ytimg.com/vi/UI4RYnQPRp0/maxres2.jpg",
+"credit": "still from Sidestops on YouTube",
+"link": "https://www.youtube.com/watch?v=UI4RYnQPRp0",
+"kind": "frame"
+},
+{
 "src": "img/yongkang-k1.jpg",
 "credit": "MAm ROFOW 022, CC0",
 "link": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E5%8C%97_Taipei_%E5%A4%A7%E5%AE%89%E5%8D%80_Da%27An_%E6%B0%B8%E5%BA%B7%E8%A1%97_Yongkang_Street_morning_March_2024_R12S_103.jpg",
@@ -1721,14 +1745,7 @@
 "pamper"
 ],
 "for": [],
-"photos": [
-{
-"src": "img/hot-spring-private-2.jpg",
-"credit": "Alfred Twu, CC0",
-"link": "https://commons.wikimedia.org/wiki/File:Taipei-metro-xinbeitou-line.jpg",
-"kind": "commons"
-}
-],
+"photos": [],
 "video": {
 "v": "AtHDRd6ICdo",
 "s": 0,
@@ -1987,6 +2004,12 @@
 "for": [],
 "photos": [
 {
+"src": "https://i.ytimg.com/vi/x1CDtTBRUEE/maxres3.jpg",
+"credit": "still from Caters Clips on YouTube",
+"link": "https://www.youtube.com/watch?v=x1CDtTBRUEE",
+"kind": "frame"
+},
+{
 "src": "img/houtong-k1.jpg",
 "credit": "4300streetcar, CC BY 4.0",
 "link": "https://commons.wikimedia.org/wiki/File:Black_cat_at_Houtong_Cat_Village_February_2026.jpg",
@@ -1997,12 +2020,6 @@
 "credit": "Chainwit., CC BY 4.0",
 "link": "https://commons.wikimedia.org/wiki/File:Houtong_Station_-_walkway_to_platforms_(2025)_-_img.jpg",
 "kind": "commons"
-},
-{
-"src": "https://i.ytimg.com/vi/x1CDtTBRUEE/maxres3.jpg",
-"credit": "still from Caters Clips on YouTube",
-"link": "https://www.youtube.com/watch?v=x1CDtTBRUEE",
-"kind": "frame"
 }
 ],
 "video": {
@@ -2048,6 +2065,18 @@
 "ailish"
 ],
 "photos": [
+{
+"src": "https://i.ytimg.com/vi/sHsVdSzcAsI/maxres3.jpg",
+"credit": "still from 胡老闆 BossHu on YouTube",
+"link": "https://www.youtube.com/watch?v=sHsVdSzcAsI",
+"kind": "frame"
+},
+{
+"src": "https://i.ytimg.com/vi/QeiMV2wvXyg/maxres3.jpg",
+"credit": "still from 想出去走路 看風景 聽音樂 on YouTube",
+"link": "https://www.youtube.com/watch?v=QeiMV2wvXyg",
+"kind": "frame"
+},
 {
 "src": "img/tamsui-k1.jpg",
 "credit": "4300streetcar, CC BY 4.0",
@@ -3061,7 +3090,20 @@
 "for": [
 "ailish"
 ],
-"photos": [],
+"photos": [
+{
+"src": "https://i.ytimg.com/vi/062puOkMmOI/maxres3.jpg",
+"credit": "still from 木小子 on YouTube",
+"link": "https://www.youtube.com/watch?v=062puOkMmOI",
+"kind": "frame"
+},
+{
+"src": "https://i.ytimg.com/vi/apIAcvJkjfk/maxres1.jpg",
+"credit": "still from 密斯朵🌸 on YouTube",
+"link": "https://www.youtube.com/watch?v=apIAcvJkjfk",
+"kind": "frame"
+}
+],
 "video": {
 "v": "JeIWezsIM2Y",
 "s": 0,
@@ -3192,7 +3234,20 @@
 "for": [
 "mum"
 ],
-"photos": [],
+"photos": [
+{
+"src": "https://i.ytimg.com/vi/T2OfW1KIl5k/maxres2.jpg",
+"credit": "still from KKday Taiwan on YouTube",
+"link": "https://www.youtube.com/watch?v=T2OfW1KIl5k",
+"kind": "frame"
+},
+{
+"src": "https://i.ytimg.com/vi/T2OfW1KIl5k/maxres3.jpg",
+"credit": "still from KKday Taiwan on YouTube",
+"link": "https://www.youtube.com/watch?v=T2OfW1KIl5k",
+"kind": "frame"
+}
+],
 "video": {
 "v": "OrFaxsXpLB4",
 "s": 0,
@@ -3239,6 +3294,12 @@
 "credit": "still from GKIDS Films on YouTube",
 "link": "https://www.youtube.com/watch?v=kUYD24MrRMs",
 "kind": "frame"
+},
+{
+"src": "https://i.ytimg.com/vi/23RDpMkSUnQ/maxres2.jpg",
+"credit": "still from ACG Travel Videos on YouTube",
+"link": "https://www.youtube.com/watch?v=23RDpMkSUnQ",
+"kind": "frame"
 }
 ],
 "video": {
@@ -3284,8 +3345,21 @@
 "culture"
 ],
 "for": [],
-"photos": [],
-"video": null
+"photos": [
+{
+"src": "https://i.ytimg.com/vi/23RDpMkSUnQ/maxres1.jpg",
+"credit": "still from ACG Travel Videos on YouTube",
+"link": "https://www.youtube.com/watch?v=23RDpMkSUnQ",
+"kind": "frame"
+}
+],
+"video": {
+"v": "23RDpMkSUnQ",
+"s": 0,
+"t": "Taipei, Taiwan - National Theater and National Concert Hall HD (2017)",
+"c": "ACG Travel Videos",
+"note": ""
+}
 }
 ]
 }

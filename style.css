@@ -100,7 +100,8 @@ h3{font-size:22px;font-weight:780}
 /* stamp layer on media */
 .stamps{position:absolute;right:-8px;top:-6px;display:flex;flex-direction:row-reverse;pointer-events:none}
 .stamps .st{width:96px;height:96px;margin-left:-44px;opacity:.92;mix-blend-mode:multiply}
-.pc .media .stamps{right:4px;top:6px}
+.pc .media .stamps{right:6px;top:8px}
+.stamps .st.onphoto{width:108px;height:108px;opacity:1;mix-blend-mode:normal;filter:drop-shadow(0 0 1.5px #fff) drop-shadow(0 0 1px #fff) drop-shadow(0 2px 6px #0006)}
 
 /* buttons */
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:7px;min-height:46px;padding:0 16px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);font-weight:700;text-decoration:none;font-size:calc(var(--fs) - 1px);white-space:nowrap}
