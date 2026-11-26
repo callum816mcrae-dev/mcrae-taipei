@@ -166,7 +166,7 @@ function renderHome() {
   return `<button class="dcard" type="button" data-gotoday="${x.d}"><b>${x.d}</b><span class="tag">${x.tag}</span><small>${first.length ? esc(first.join(', ')) + (n > 2 ? ` and ${n - 2} more` : '') : 'Nothing yet'}</small></button>`; }).join('');
 }
 function heroMedia() {
- const h = PD.hero, poster = big(byId['xinyi-xmas']) || '';
+ const h = PD.hero, xf = (byId['xinyi-xmas'].photos || []).find(p => p.kind === 'frame'), poster = xf ? xf.src : big(byId['xinyi-xmas']) || '';
  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches || (navigator.connection && navigator.connection.saveData);
  $('#heroMedia').innerHTML = (poster ? `<img src="${esc(poster)}" alt="">` : '') + (h && !reduce ? `<iframe title="Xinyi at Christmas" allow="autoplay; encrypted-media" src="https://www.youtube-nocookie.com/embed/${esc(h.v)}?autoplay=1&mute=1&controls=0&loop=1&playlist=${esc(h.v)}&start=${h.s || 0}&playsinline=1&modestbranding=1&rel=0&iv_load_policy=3&disablekb=1&enablejsapi=1&origin=${encodeURIComponent(location.origin)}"></iframe>` : '');
  if (h) $('#hero').insertAdjacentHTML('beforeend', `<a class="hero-credit" href="https://www.youtube.com/watch?v=${esc(h.v)}&t=${h.s}" target="_blank" rel="noopener">Video: ${esc(h.c)}</a>`);
