@@ -1,0 +1,3099 @@
+{
+"built": "2026-11-26T13:24Z",
+"hero": {
+"v": "qzvhlTkaGjM",
+"s": 420,
+"t": "Taiwan Walking Tour｜Lighting the Christmas Tree with 100 Santas in Xinyi, Taipei🎄✨｜4K HDR",
+"c": "Taiwan Walker",
+"note": ""
+},
+"places": [
+{
+"id": "xinyi-xmas",
+"cat": "christmas",
+"title": "Xinyi Christmas lights",
+"why": "Fifteen department stores light up the skybridges between City Hall and Taipei 101. The big night out for Christmas.",
+"area": "Xinyi",
+"time": "2 to 3 hrs",
+"effort": 1,
+"rain": false,
+"cost": "Free",
+"slot": "evening",
+"getting": "MRT Red line to Taipei 101/World Trade Center, or Blue line to City Hall. About 15 min from Da'an.",
+"hours": "Lights on from dusk, roughly 5pm to 11pm",
+"note": "2026 dates still listed as TBD on Taipei Travel. Last year ran to early January. Very busy on the 24th and 25th.",
+"closed": [],
+"link": "https://www.travel.taipei/en/event-calendar/details/66776",
+"group": "Christmas",
+"ll": [
+25.04112,
+121.56621
+],
+"vibe": "classic",
+"zh": "信義區 市政府站 聖誕燈",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Taipei%20City%20Hall%20Xinyi",
+"mapq": "Taipei City Hall Xinyi",
+"tags": [
+"night"
+],
+"for": [],
+"photos": [
+{
+"src": "img/xinyi-xmas-k1.jpg",
+"credit": "midnightbreakfastcafe, CC BY 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:%22Welcome_to_Taipei_2022._Hope_for_World_Peace.%22.jpg",
+"kind": "commons"
+},
+{
+"src": "img/xinyi-xmas-k2.jpg",
+"credit": "fullfen666, CC BY-SA 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:%E3%80%90%E5%8F%B0%E5%8C%97%E6%99%AF%E9%BB%9E%E3%80%82101%E8%80%B6%E8%AA%95%E5%9F%8E%E3%80%91_(30646037903).jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "3DO7stfJzwk",
+"s": 0,
+"t": "Christmas in Taipei 2025 | Xinyi’s magical holiday lights",
+"c": "Taiwan News",
+"note": ""
+}
+},
+{
+"id": "paradise-road",
+"cat": "christmas",
+"title": "Paradise Road church lights",
+"why": "Xinsheng South Road has five churches in a row, all decorated, with light displays down to Da'an Park. Ten minutes from where they're staying.",
+"area": "Da'an",
+"time": "1 to 2 hrs",
+"effort": 1,
+"rain": false,
+"cost": "Free",
+"slot": "evening",
+"getting": "Walk from Da'an, or MRT to Daan Park station.",
+"hours": "Last year lights ran 5pm to 10pm nightly to Jan 1",
+"note": "2026 dates TBD. Easy first evening if the flight lands late on the 24th.",
+"closed": [],
+"link": "https://travel.taipei/en/event-calendar/details/66777",
+"group": "Christmas",
+"ll": [
+25.02889,
+121.53358
+],
+"vibe": "local",
+"zh": "新生南路 聖家堂",
+"zhAddr": "臺北市大安區新生南路一段",
+"maps": "https://www.google.com/maps/search/?api=1&query=Paradise%20Road%20church%20lights%20Taipei",
+"mapq": "臺北市大安區新生南路一段",
+"tags": [
+"night"
+],
+"for": [],
+"photos": [
+{
+"src": "img/paradise-road-3.jpg",
+"credit": "Solomon203, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Holy_Family_Catholic_Church_Taipei_face_20190217.jpg",
+"kind": "commons"
+},
+{
+"src": "img/paradise-road-2.jpg",
+"credit": "台湾でSamuel in Taiwan, CC BY-SA 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:Christmas_tree_at_Taipei_Store,_Uni-President_Department_Store_20181129.jpg",
+"kind": "commons"
+}
+],
+"video": null
+},
+{
+"id": "christmasland",
+"cat": "christmas",
+"title": "Christmasland, Banqiao",
+"why": "New Taipei's huge Christmas festival. Giant tree, laser show on City Hall, a tunnel of lights and Christmas markets.",
+"area": "Banqiao",
+"time": "2 to 3 hrs",
+"effort": 1,
+"rain": false,
+"cost": "Free",
+"slot": "evening",
+"getting": "MRT Blue line straight to Banqiao, about 25 min. Exit 2.",
+"hours": "Markets 11am to 10pm. Light shows in the evening.",
+"note": "Runs Nov 13 to Dec 27. Closed by the 28th. Huge crowds on weekends.",
+"closed": [
+"28"
+],
+"link": "https://christmasland.ntpc.gov.tw/en/",
+"group": "Christmas",
+"ll": [
+25.0125,
+121.46545
+],
+"vibe": "classic",
+"zh": "新北歡樂耶誕城 板橋",
+"zhAddr": "新北市政府 板橋",
+"maps": "https://www.google.com/maps/search/?api=1&query=Christmasland%20Taipei",
+"mapq": "新北市政府 板橋",
+"tags": [
+"night"
+],
+"for": [],
+"photos": [
+{
+"src": "img/christmasland-k1.jpg",
+"credit": "xiangyang17, CC BY 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:2024_Christmasland_in_New_Taipei_City_(54182378893).jpg",
+"kind": "commons"
+},
+{
+"src": "img/christmasland-2.jpg",
+"credit": "xiangyang17, CC BY 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:2024_Christmasland_in_New_Taipei_City_(54181221382).jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "zvvri7K3wb0",
+"s": 0,
+"t": "New Taipei City Christmasland 2025 Tawain | Giant Trees, Dazzling Lights & Festive Crowds",
+"c": "Kevin & Ange                  How we see the world",
+"note": ""
+}
+},
+{
+"id": "xmas-dinner-western",
+"cat": "dinner",
+"title": "Hotel Christmas dinner",
+"why": "A proper sit-down Christmas set menu. Most five-star hotels in Xinyi do one on the 24th and 25th.",
+"area": "Xinyi",
+"time": "2 hrs",
+"effort": 1,
+"rain": true,
+"cost": "NT$2,500 to 6,000 pp",
+"slot": "evening",
+"getting": "Taxi or MRT to Xinyi.",
+"hours": "Set menus only on Dec 24 and 25, usually 5pm to 10pm",
+"note": "Book by early December. Deposits are common. Example: Smith & Wollensky lists a NT$5,980 Christmas set with a 2 hour limit.",
+"closed": [],
+"link": "https://www.opentable.com/region/taipei-restaurants",
+"group": "Food",
+"ll": [
+25.0353,
+121.56262
+],
+"vibe": "classic",
+"zh": "飯店聖誕大餐",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Christmas%20dinner%20Xinyi%20Taipei",
+"mapq": "Christmas dinner Xinyi Taipei",
+"tags": [
+"food"
+],
+"for": [],
+"photos": [
+{
+"src": "img/xmas-dinner-western-1.jpg",
+"credit": "Chris Olszewski, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Christmas_Eve_dinner_table_with_Christmas_food_01.jpg",
+"kind": "commons"
+},
+{
+"src": "img/xmas-dinner-western-2.jpg",
+"credit": "CharmaineZoe's Marvelous Melange from England, CC BY 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:Christmas_Dinner_2014_Stuffed_Roast_Turkey_leg,_roast_potatoes,_parsnips,_brussel_sprouts,_pigs_in_blankets,_cranberry_sauce_%26_gravy_(48122315877).jpg",
+"kind": "commons"
+}
+],
+"video": null
+},
+{
+"id": "mala-hotpot",
+"cat": "dinner",
+"title": "Hot pot night",
+"why": "Everyone cooks at the table. Loud, warm and very Taiwanese. Good for four people who want to talk.",
+"area": "Xinyi or Da'an",
+"time": "2 hrs",
+"effort": 1,
+"rain": true,
+"cost": "NT$700 to 1,200 pp",
+"slot": "evening",
+"getting": "Several branches. Taxi or MRT.",
+"hours": "Usually 11:30am to late",
+"note": "Book for the 25th. All-you-can-eat places have a time limit, often 100 to 120 min.",
+"closed": [],
+"link": "https://www.google.com/maps/search/?api=1&query=hot+pot+Xinyi+Taipei",
+"group": "Food",
+"ll": [
+25.03384,
+121.5645
+],
+"vibe": "local",
+"zh": "麻辣火鍋",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=hot%20pot%20Xinyi%20District%20Taipei",
+"mapq": "hot pot Xinyi District Taipei",
+"tags": [
+"food"
+],
+"for": [],
+"photos": [
+{
+"src": "img/mala-hotpot-k1.jpg",
+"credit": "御輿大命, CC0",
+"link": "https://commons.wikimedia.org/wiki/File:Taiwanese_hot-pot.jpg",
+"kind": "commons"
+},
+{
+"src": "img/mala-hotpot-k2.jpg",
+"credit": "3steph14, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Hot_pot_restaurant.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "CVGT7wA1FEg",
+"s": 0,
+"t": "Best HOT POT In TAIPEI, TAIWAN?  New Mala Hot Pot Plus 馬辣",
+"c": "Jeff Tam",
+"note": ""
+}
+},
+{
+"id": "taipei101",
+"cat": "sights",
+"title": "Taipei 101 observatory",
+"why": "Fast lift to the 89th floor and the whole city below. Go near sunset to see day turn to night.",
+"area": "Xinyi",
+"time": "1.5 hrs",
+"effort": 1,
+"rain": false,
+"cost": "About NT$600 pp",
+"slot": "evening",
+"getting": "MRT Red line to Taipei 101/World Trade Center, 10 min from Da'an.",
+"hours": "Daily, roughly 10am to 9pm",
+"note": "Book a time slot online for the 24th to 27th. Skip it if it's cloudy, you just see fog. Ticket desk moved to the office tower 1F from July 2026.",
+"closed": [],
+"link": "https://www.taipei-101.com.tw/en/observatory",
+"group": "Culture",
+"ll": [
+25.03384,
+121.5645
+],
+"vibe": "classic",
+"zh": "台北101觀景台",
+"zhAddr": "臺北市信義區信義路五段7號",
+"maps": "https://www.google.com/maps/search/?api=1&query=Taipei%20101%20observatory%20Taipei",
+"mapq": "臺北市信義區信義路五段7號",
+"tags": [
+"night"
+],
+"for": [
+"dad"
+],
+"photos": [
+{
+"src": "img/taipei101-k1.jpg",
+"credit": "xiangyang17, CC BY 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:View_of_skyscrapers_from_Taipei_101_Observatory_20250518.jpg",
+"kind": "commons"
+},
+{
+"src": "img/taipei101-k2.jpg",
+"credit": "Armand du Plessis, CC BY 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:Taipei_101_Tuned_Mass_Damper_2010.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "BFJQMeQS6Cc",
+"s": 0,
+"t": "Taipei 101 Experience: The FULL Tour (89F, 101F, Sky Deck) | Taiwan Travel",
+"c": "Puri and Sue",
+"note": ""
+}
+},
+{
+"id": "elephant-mtn",
+"cat": "sights",
+"title": "Elephant Mountain",
+"why": "The classic photo of Taipei 101. Twenty minutes of steep stairs to the first viewpoint, then you're above the city.",
+"area": "Xinyi",
+"time": "1.5 hrs",
+"effort": 3,
+"rain": false,
+"cost": "Free",
+"slot": "afternoon",
+"getting": "MRT Red line to Xiangshan, 10 min walk to the trailhead.",
+"hours": "Open all the time. Best an hour before sunset.",
+"note": "Steep and slippery when wet. Grippy shoes. You don't have to go to the top, the first lookout is the best one.",
+"closed": [],
+"link": "https://www.travel.taipei/en/attraction/details/1458",
+"group": "Culture",
+"ll": [
+25.02654,
+121.57554
+],
+"vibe": "classic",
+"zh": "象山步道",
+"zhAddr": "臺北市信義區信義路五段150巷",
+"maps": "https://www.google.com/maps/search/?api=1&query=Elephant%20Mountain%20Taipei",
+"mapq": "臺北市信義區信義路五段150巷",
+"tags": [
+"outdoors",
+"night",
+"sport"
+],
+"for": [],
+"photos": [
+{
+"src": "img/elephant-mtn-k1.jpg",
+"credit": "Balon Greyjoy, CC0",
+"link": "https://commons.wikimedia.org/wiki/File:20190418_Elephant_Mountain_view-3.jpg",
+"kind": "commons"
+},
+{
+"src": "img/elephant-mtn-k2.jpg",
+"credit": "Balon Greyjoy, CC0",
+"link": "https://commons.wikimedia.org/wiki/File:20190418_Elephant_Mountain_view-4.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "xg1yV8_AlrE",
+"s": 0,
+"t": "Elephant Mountain Hike Taipei | Can You Do It in 30 mins?",
+"c": "Chris Leung",
+"note": ""
+}
+},
+{
+"id": "longshan",
+"cat": "culture",
+"title": "Longshan Temple",
+"why": "Taipei's best-known temple. Smoke, carvings and people praying all day. Feels very alive.",
+"area": "Wanhua",
+"time": "45 min",
+"effort": 1,
+"rain": true,
+"cost": "Free",
+"slot": "morning",
+"getting": "MRT Blue line to Longshan Temple, 15 min.",
+"hours": "Daily 6am to 10pm",
+"note": "Go in the morning when it's calmer. Pair with Bopiliao next door.",
+"closed": [],
+"link": "https://www.lungshan.org.tw/en/",
+"group": "Culture",
+"ll": [
+25.03528,
+121.49958
+],
+"vibe": "classic",
+"zh": "艋舺龍山寺",
+"zhAddr": "臺北市萬華區廣州街211號",
+"maps": "https://www.google.com/maps/search/?api=1&query=Longshan%20Temple%20Taipei",
+"mapq": "臺北市萬華區廣州街211號",
+"tags": [
+"culture"
+],
+"for": [
+"mum"
+],
+"photos": [
+{
+"src": "img/longshan-k1.jpg",
+"credit": "Bernard Gagnon, CC BY-SA 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:Longshan_Temple,_Taipei_01.jpg",
+"kind": "commons"
+},
+{
+"src": "img/longshan-k2.jpg",
+"credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Mengjia-Longshan-Temple-06.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "EYRDmkHnHso",
+"s": 0,
+"t": "Longshan Temple of Taipei | Architecture | Showcase",
+"c": "Showcase",
+"note": ""
+}
+},
+{
+"id": "bopiliao",
+"cat": "culture",
+"title": "Bopiliao old street",
+"why": "A preserved block of Qing-era red brick shopfronts behind Longshan Temple. Quiet and photogenic.",
+"area": "Wanhua",
+"time": "30 min",
+"effort": 1,
+"rain": false,
+"cost": "Free",
+"slot": "morning",
+"getting": "5 min walk from Longshan Temple.",
+"hours": "Buildings 9am to 6pm. Exhibits closed Mondays.",
+"note": "Mostly outdoors. Exhibit rooms closed Mon 28th.",
+"closed": [],
+"link": "https://www.travel.taipei/en/attraction/details/1414",
+"group": "Culture",
+"ll": [
+25.03685,
+121.50227
+],
+"vibe": "classic",
+"zh": "剝皮寮歷史街區",
+"zhAddr": "臺北市萬華區康定路173巷",
+"maps": "https://www.google.com/maps/search/?api=1&query=Bopiliao%20old%20street%20Taipei",
+"mapq": "臺北市萬華區康定路173巷",
+"tags": [
+"culture",
+"shop"
+],
+"for": [],
+"photos": [
+{
+"src": "img/bopiliao-k1.jpg",
+"credit": "lienyuan lee, CC BY 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:%E5%89%9D%E7%9A%AE%E5%AF%AE_Bopiliao_Historic_Block_-_panoramio.jpg",
+"kind": "commons"
+},
+{
+"src": "img/bopiliao-k2.jpg",
+"credit": "NateBergin, CC BY 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:09_Street_in_Bopiliao_Taipei.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "qhURcwtMLEc",
+"s": 0,
+"t": "{Old Street} Travel in Taiwan -- Bopiliao Historic Block",
+"c": "Taiwan Everything",
+"note": ""
+}
+},
+{
+"id": "cks",
+"cat": "sights",
+"title": "Chiang Kai-shek Memorial Hall",
+"why": "Huge white hall and a big plaza with two grand theatres. Watch the guard change on the hour.",
+"area": "Zhongzheng",
+"time": "1 hr",
+"effort": 1,
+"rain": true,
+"cost": "Free",
+"slot": "morning",
+"getting": "MRT to CKS Memorial Hall, 1 stop from Da'an area.",
+"hours": "Plaza always open. Hall 9am to 6pm.",
+"note": "Guard change every hour 9am to 5pm. Check if the main hall is under renovation before going.",
+"closed": [],
+"link": "https://www.cksmh.gov.tw/en/",
+"group": "Culture",
+"ll": [
+25.03458,
+121.52178
+],
+"vibe": "classic",
+"zh": "中正紀念堂",
+"zhAddr": "臺北市中正區中山南路21號",
+"maps": "https://www.google.com/maps/search/?api=1&query=Chiang%20Kai-shek%20Memorial%20Hall%20Taipei",
+"mapq": "臺北市中正區中山南路21號",
+"tags": [
+"culture"
+],
+"for": [],
+"photos": [
+{
+"src": "img/cks-k1.jpg",
+"credit": "AngMoKio, CC BY-SA 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_memorial_amk.jpg",
+"kind": "commons"
+},
+{
+"src": "img/cks-2.jpg",
+"credit": "AngMoKio, CC BY-SA 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_Memorial_Gate_e_amk.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "W0Flw5HYI0o",
+"s": 0,
+"t": "Changing of Guards - Chiang Kai-Shek Memorial Hall  Taiwan see in 4K",
+"c": "Passion4Travels",
+"note": ""
+}
+},
+{
+"id": "palace-museum",
+"cat": "culture",
+"title": "National Palace Museum",
+"why": "One of the great collections of Chinese art. Jade cabbage, bronze, porcelain. A perfect rainy morning.",
+"area": "Shilin",
+"time": "2 to 3 hrs",
+"effort": 1,
+"rain": true,
+"cost": "NT$350 pp",
+"slot": "morning",
+"getting": "Taxi 30 min, or MRT to Shilin then bus R30.",
+"hours": "9am to 5pm. Closed Mondays.",
+"note": "Closed Mon Dec 28. Pick one gallery, don't try to see it all.",
+"closed": [
+"28"
+],
+"link": "https://www.npm.gov.tw/en/",
+"group": "Culture",
+"ll": [
+25.10157,
+121.54886
+],
+"vibe": "classic",
+"zh": "國立故宮博物院",
+"zhAddr": "臺北市士林區至善路二段221號",
+"maps": "https://www.google.com/maps/search/?api=1&query=National%20Palace%20Museum%20Taipei",
+"mapq": "臺北市士林區至善路二段221號",
+"tags": [
+"culture"
+],
+"for": [],
+"photos": [
+{
+"src": "img/palace-museum-k1.jpg",
+"credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_National-Palace-Museum-01.jpg",
+"kind": "commons"
+},
+{
+"src": "img/palace-museum-k2.jpg",
+"credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_National-Palace-Museum-04.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "7GTPDyUcs6Y",
+"s": 0,
+"t": "Inside Taiwan’s National Palace Museum: Must-See Treasures",
+"c": "NBS Travel",
+"note": ""
+}
+},
+{
+"id": "dihua",
+"cat": "culture",
+"title": "Dihua Street",
+"why": "Old trading street full of dried goods, tea, fabric and small cafes in restored shophouses.",
+"area": "Datong",
+"time": "1.5 hrs",
+"effort": 1,
+"rain": false,
+"cost": "Free",
+"slot": "afternoon",
+"getting": "MRT to Beimen or Daqiaotou, 20 min.",
+"hours": "Shops roughly 9am to 7pm",
+"note": "Some shops close Sunday. Xiahai City God Temple is on the street.",
+"closed": [],
+"link": "https://www.travel.taipei/en/attraction/details/1416",
+"group": "Culture",
+"ll": [
+25.05617,
+121.51022
+],
+"vibe": "local",
+"zh": "迪化街",
+"zhAddr": "臺北市大同區迪化街一段",
+"maps": "https://www.google.com/maps/search/?api=1&query=Dihua%20Street%20Taipei",
+"mapq": "臺北市大同區迪化街一段",
+"tags": [
+"culture",
+"food",
+"shop"
+],
+"for": [
+"mum"
+],
+"photos": [
+{
+"src": "img/dihua-k1.jpg",
+"credit": "This Photo was taken by Supanut Arunoprayote., CC BY 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Buildings_along_Dihua_Street_07.23_(2).jpg",
+"kind": "commons"
+},
+{
+"src": "img/dihua-k2.jpg",
+"credit": "lumoplank, CC0",
+"link": "https://commons.wikimedia.org/wiki/File:Dadaocheng,_Taipei_-_Dadaocheng5109.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "_8C7a7m6CdY",
+"s": 0,
+"t": "Dihua Street, Taipei City: What to Expect?",
+"c": "Led Zippo",
+"note": ""
+}
+},
+{
+"id": "dadaocheng-wharf",
+"cat": "sights",
+"title": "Dadaocheng Wharf sunset",
+"why": "Riverside at the end of Dihua Street. Food trucks, a few bars and a good sunset over the water.",
+"area": "Datong",
+"time": "1 hr",
+"effort": 1,
+"rain": false,
+"cost": "Free",
+"slot": "evening",
+"getting": "Walk from Dihua Street.",
+"hours": "Open all the time",
+"note": "Pairs with Dihua Street in one afternoon.",
+"closed": [],
+"link": "https://www.travel.taipei/en/attraction/details/1560",
+"group": "Culture",
+"ll": [
+25.05636,
+121.51164
+],
+"vibe": "local",
+"zh": "大稻埕碼頭",
+"zhAddr": "臺北市大同區民生西路底",
+"maps": "https://www.google.com/maps/search/?api=1&query=Dadaocheng%20Wharf%20sunset%20Taipei",
+"mapq": "臺北市大同區民生西路底",
+"tags": [
+"culture",
+"outdoors"
+],
+"for": [],
+"photos": [
+{
+"src": "img/dadaocheng-wharf-k1.jpg",
+"credit": "CEphoto, Uwe Aranas, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Flood-Gate-01.jpg",
+"kind": "commons"
+},
+{
+"src": "img/dadaocheng-wharf-k2.jpg",
+"credit": "迷惘的人生, CC BY-SA 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:Dadaocheng_Wharf_Container_Market_20240722.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "Rh1nkM7hd_M",
+"s": 0,
+"t": "Dadaocheng Wharf & Evening Bike Ride 🚴‍♂️🌃 | 📍𝑻𝒂𝒊𝒑𝒆𝒊 | Whirlwind Trip",
+"c": "Taiwan Food & Travel",
+"note": ""
+}
+},
+{
+"id": "huashan",
+"cat": "culture",
+"title": "Huashan 1914 Creative Park",
+"why": "An old winery turned into galleries, design shops and cafes. Often has a Christmas market.",
+"area": "Zhongzheng",
+"time": "1.5 hrs",
+"effort": 1,
+"rain": true,
+"cost": "Free to walk around",
+"slot": "afternoon",
+"getting": "MRT to Zhongxiao Xinsheng, 10 min.",
+"hours": "Grounds always open. Shops roughly 11am to 9pm.",
+"note": "Check what exhibitions are on that week.",
+"closed": [],
+"link": "https://www.huashan1914.com/w/huashan1914_en/index",
+"group": "Culture",
+"ll": [
+25.04292,
+121.52283
+],
+"vibe": "local",
+"zh": "華山1914文化創意產業園區",
+"zhAddr": "臺北市中正區八德路一段1號",
+"maps": "https://www.google.com/maps/search/?api=1&query=Huashan%201914%20Creative%20Park%20Taipei",
+"mapq": "臺北市中正區八德路一段1號",
+"tags": [
+"culture",
+"shop"
+],
+"for": [],
+"photos": [
+{
+"src": "img/huashan-k1.jpg",
+"credit": "Billy1125, Public domain",
+"link": "https://commons.wikimedia.org/wiki/File:Huashan_1914_Creative_Park_and_Hueida_Building_20090127.jpg",
+"kind": "commons"
+},
+{
+"src": "img/huashan-k2.jpg",
+"credit": "Wpcpey, CC BY 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Huashan_1914,_Syntrend_and_Jinshan_e01_20150701.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "KApayfiB2K4",
+"s": 0,
+"t": "Huashan 1914 Creative Park [Taiwan] Travel Guide 2023 [4K]",
+"c": "ALTravel",
+"note": ""
+}
+},
+{
+"id": "songshan-cultural",
+"cat": "culture",
+"title": "Songshan Cultural Park",
+"why": "Old tobacco factory with brick buildings, a pond and a big design bookstore next door.",
+"area": "Xinyi",
+"time": "1.5 hrs",
+"effort": 1,
+"rain": true,
+"cost": "Free",
+"slot": "afternoon",
+"getting": "MRT to Sun Yat-sen Memorial Hall, 10 min walk.",
+"hours": "Grounds 8am to 10pm",
+"note": "Easy to combine with Xinyi lights the same evening.",
+"closed": [],
+"link": "https://www.songshanculturalpark.org/en",
+"group": "Culture",
+"ll": [
+25.04503,
+121.55951
+],
+"vibe": "local",
+"zh": "松山文創園區",
+"zhAddr": "臺北市信義區光復南路133號",
+"maps": "https://www.google.com/maps/search/?api=1&query=Songshan%20Cultural%20Park%20Taipei",
+"mapq": "臺北市信義區光復南路133號",
+"tags": [
+"culture",
+"shop"
+],
+"for": [],
+"photos": [
+{
+"src": "img/songshan-cultural-k1.jpg",
+"credit": "Chongkian, CC BY-SA 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:Baroque_Garden,_Songshan_Cultural_and_Creative_Park_20130402.jpg",
+"kind": "commons"
+},
+{
+"src": "img/songshan-cultural-k2.jpg",
+"credit": "Koala0090, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Inspection_room_of_former_Songshan_Tobacco_Factory.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "iWRdgXxoDRg",
+"s": 0,
+"t": "Songshan Cultural and Creative Park in a former tobacco factory / Taipei, Taiwan / 4K HDR",
+"c": "Sven Pertermann",
+"note": ""
+}
+},
+{
+"id": "sun-yatsen",
+"cat": "sights",
+"title": "Sun Yat-sen Memorial Hall",
+"why": "Big hall with a guard change and a straight view to Taipei 101 across the park.",
+"area": "Xinyi",
+"time": "45 min",
+"effort": 1,
+"rain": true,
+"cost": "Free",
+"slot": "afternoon",
+"getting": "MRT Blue line to Sun Yat-sen Memorial Hall.",
+"hours": "9am to 6pm",
+"note": "",
+"closed": [],
+"link": "https://www.yatsen.gov.tw/en/",
+"group": "Culture",
+"ll": [
+25.03999,
+121.56029
+],
+"vibe": "classic",
+"zh": "國父紀念館",
+"zhAddr": "臺北市信義區仁愛路四段505號",
+"maps": "https://www.google.com/maps/search/?api=1&query=Sun%20Yat-sen%20Memorial%20Hall%20Taipei",
+"mapq": "臺北市信義區仁愛路四段505號",
+"tags": [
+"culture"
+],
+"for": [],
+"photos": [
+{
+"src": "img/sun-yatsen-k1.jpg",
+"credit": "ume-y, CC BY 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:Sun_Yat-sen_Memorial_Hall,_Taipei_20170502.jpg",
+"kind": "commons"
+},
+{
+"src": "img/sun-yatsen-k2.jpg",
+"credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Sun-Yat-sen-Memorial-Hall-02.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "q7ORbngszOQ",
+"s": 30,
+"t": "Changing of the guard at Sun Yat-Sen Memorial Hall, Taipei - Full ceremony",
+"c": "Walk with us - Singapore ",
+"note": ""
+}
+},
+{
+"id": "ximending",
+"cat": "sights",
+"title": "Ximending",
+"why": "Taipei's busy pedestrian shopping area. Young, loud, neon. Good for people watching and snacks.",
+"area": "Wanhua",
+"time": "1.5 hrs",
+"effort": 1,
+"rain": false,
+"cost": "Free",
+"slot": "evening",
+"getting": "MRT Blue line to Ximen, 15 min.",
+"hours": "Shops roughly 11am to 10pm",
+"note": "The Red House is right there.",
+"closed": [],
+"link": "https://www.travel.taipei/en/attraction/details/1452",
+"group": "Culture",
+"ll": [
+25.04347,
+121.50719
+],
+"vibe": "classic",
+"zh": "西門町",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Ximending%20Taipei",
+"mapq": "Ximending Taipei",
+"tags": [
+"night",
+"shop"
+],
+"for": [
+"ailish"
+],
+"photos": [
+{
+"src": "img/ximending-k1.jpg",
+"credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Red-House-Theater-01.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "8VFmjrMw0Ts",
+"s": 60,
+"t": "Night Walk in XiMenDing(西门町), Taipei, Taiwan [4K]",
+"c": "Simple Girl",
+"note": ""
+}
+},
+{
+"id": "daan-park",
+"cat": "sights",
+"title": "Da'an Forest Park",
+"why": "Taipei's central park. Right next to their stay. Good for a morning walk and seeing locals do tai chi.",
+"area": "Da'an",
+"time": "45 min",
+"effort": 1,
+"rain": false,
+"cost": "Free",
+"slot": "morning",
+"getting": "Walk, or MRT to Daan Park.",
+"hours": "Open all the time",
+"note": "Christmas tree at the Xinsheng S Rd and Xinyi Rd corner.",
+"closed": [],
+"link": "https://www.travel.taipei/en/attraction/details/1386",
+"group": "Culture",
+"ll": [
+25.02969,
+121.53582
+],
+"vibe": "local",
+"zh": "大安森林公園",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Da%27an%20Forest%20Park%20Taipei",
+"mapq": "Da'an Forest Park Taipei",
+"tags": [
+"outdoors"
+],
+"for": [],
+"photos": [
+{
+"src": "img/daan-park-k1.jpg",
+"credit": "​臺北市政府觀光傳播局, Attribution",
+"link": "https://commons.wikimedia.org/wiki/File:Daan_Park_20210817.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "0WW5OzibGjc",
+"s": 0,
+"t": "Exploring Daan Forest Park in Taipei | Bamboo Grove, Lakes & Wildlife Walking Tour | Entropic Travel",
+"c": "Entropic Travel",
+"note": ""
+}
+},
+{
+"id": "shilin-residence",
+"cat": "sights",
+"title": "Shilin Official Residence gardens",
+"why": "Rose gardens and lawns at Chiang Kai-shek's old house. Calm and pretty.",
+"area": "Shilin",
+"time": "1 hr",
+"effort": 1,
+"rain": false,
+"cost": "Gardens free, house NT$100",
+"slot": "morning",
+"getting": "MRT Red line to Shilin, 10 min walk.",
+"hours": "Gardens 8am to 5pm. House closed Mondays.",
+"note": "House closed Mon 28th. Pairs well with the Palace Museum.",
+"closed": [],
+"link": "https://www.culture.tw/en/",
+"group": "Culture",
+"ll": [
+25.09633,
+121.5314
+],
+"vibe": "local",
+"zh": "士林官邸",
+"zhAddr": "臺北市士林區福林路60號",
+"maps": "https://www.google.com/maps/search/?api=1&query=Shilin%20Official%20Residence%20gardens%20Taipei",
+"mapq": "臺北市士林區福林路60號",
+"tags": [
+"culture",
+"outdoors"
+],
+"for": [],
+"photos": [
+{
+"src": "img/shilin-residence-k1.jpg",
+"credit": "lienyuan lee, CC BY 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:Shilin_Official_Residence_Gardens_%E5%A3%AB%E6%9E%97%E5%AE%98%E9%82%B8_-_panoramio.jpg",
+"kind": "commons"
+},
+{
+"src": "img/shilin-residence-2.jpg",
+"credit": "阿道, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Rose_Garden,_Shilin_Official_Residence_03_20251129.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "29R_DGtflc8",
+"s": 0,
+"t": "Shilin Residence Park Taiwan | Chiang Kai-Shek Residence, Rose Garden & Greenhouse | Entropic Travel",
+"c": "Entropic Travel",
+"note": ""
+}
+},
+{
+"id": "lin-family",
+"cat": "culture",
+"title": "Lin Family Mansion and Garden",
+"why": "The best traditional Chinese garden in the area. Ponds, rockeries and courtyards.",
+"area": "Banqiao",
+"time": "1.5 hrs",
+"effort": 1,
+"rain": false,
+"cost": "Free",
+"slot": "afternoon",
+"getting": "MRT Blue line to Fuzhong, 10 min walk. 30 min from Da'an.",
+"hours": "9am to 5pm. Closed first Monday of the month.",
+"note": "Same side of town as Christmasland. Do both in one afternoon and evening.",
+"closed": [],
+"link": "https://www.linfamily.ntpc.gov.tw/",
+"group": "Culture",
+"ll": [
+25.00877,
+121.45928
+],
+"vibe": "local",
+"zh": "林本源園邸",
+"zhAddr": "新北市板橋區西門街9號",
+"maps": "https://www.google.com/maps/search/?api=1&query=Lin%20Family%20Mansion%20and%20Garden%20Taipei",
+"mapq": "新北市板橋區西門街9號",
+"tags": [
+"culture"
+],
+"for": [],
+"photos": [
+{
+"src": "img/lin-family-k2.jpg",
+"credit": "HC Lin, CC BY 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:Lin_Family_Mansion_and_Garden_20230615.jpg",
+"kind": "commons"
+},
+{
+"src": "img/lin-family-2.jpg",
+"credit": "Taiwankengo, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:2020_Three-house_Courtyard_(Lin_Family_Mansion_and_Garden)_ii.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "OuVccZnIuY8",
+"s": 0,
+"t": "Lin Family Mansion & Garden – Explore Taiwan’s Historic Elite Estate",
+"c": "Moment Capsule",
+"note": ""
+}
+},
+{
+"id": "yongkang",
+"cat": "food",
+"title": "Yongkang Street",
+"why": "Ten minutes from their stay. Din Tai Fung's original shop, beef noodle soup, mango ice, tea shops.",
+"area": "Da'an",
+"time": "1.5 hrs",
+"effort": 1,
+"rain": false,
+"cost": "NT$200 to 500 pp",
+"slot": "evening",
+"getting": "MRT to Dongmen, or walk.",
+"hours": "Most places 11am to 9pm",
+"note": "Good first-night option. Din Tai Fung queues are long, take a number and walk around.",
+"closed": [],
+"link": "https://www.travel.taipei/en/attraction/details/1389",
+"group": "Food",
+"ll": [
+25.03246,
+121.52973
+],
+"vibe": "local",
+"zh": "永康街",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Yongkang%20Street%20Taipei",
+"mapq": "Yongkang Street Taipei",
+"tags": [
+"food",
+"shop"
+],
+"for": [],
+"photos": [
+{
+"src": "img/yongkang-k1.jpg",
+"credit": "MAm ROFOW 022, CC0",
+"link": "https://commons.wikimedia.org/wiki/File:TW_%E5%8F%B0%E7%81%A3_Taiwan_%E5%8F%B0%E5%8C%97_Taipei_%E5%A4%A7%E5%AE%89%E5%8D%80_Da%27An_%E6%B0%B8%E5%BA%B7%E8%A1%97_Yongkang_Street_morning_March_2024_R12S_103.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "UI4RYnQPRp0",
+"s": 0,
+"t": "Yongkang Street Taipei | The Ultimate Food & Travel Spot",
+"c": "Sidestops",
+"note": ""
+}
+},
+{
+"id": "din-tai-fung",
+"cat": "food",
+"title": "Din Tai Fung",
+"why": "The soup dumpling place everyone talks about. Watch the cooks fold them through the window.",
+"area": "Xinyi or Da'an",
+"time": "1 hr",
+"effort": 1,
+"rain": true,
+"cost": "NT$600 to 900 pp",
+"slot": "afternoon",
+"getting": "Original on Xinyi Rd near Dongmen. Big branch in Taipei 101.",
+"hours": "Roughly 10am to 9pm",
+"note": "Expect a wait on the 25th. Go at 2pm to dodge the rush.",
+"closed": [],
+"link": "https://www.dintaifung.com.tw/eng/",
+"group": "Food",
+"ll": [
+25.03347,
+121.56452
+],
+"vibe": "classic",
+"zh": "鼎泰豐",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Din%20Tai%20Fung%20Taipei",
+"mapq": "Din Tai Fung Taipei",
+"tags": [
+"food"
+],
+"for": [],
+"photos": [
+{
+"src": "img/din-tai-fung-k1.jpg",
+"credit": "jslander from Din Tai Fung Dumpling House in South Baldwin Avenue Arcadia, Calif, CC BY 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:Xiaolongbao_on_a_tang_chi_by_jslander_at_Din_Tai_Fung,_Arcadia.jpg",
+"kind": "commons"
+},
+{
+"src": "img/din-tai-fung-k2.jpg",
+"credit": "LN9267, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Maxwell_Food_Centre_dumplings_and_xiaolongbao_14-05-2024.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "Ga0HrDtVh7M",
+"s": 0,
+"t": "Din Tai Fung at Taipei 101: How to Eat Taiwanese Soup Dumplings!",
+"c": "Mark Wiens",
+"note": ""
+}
+},
+{
+"id": "raohe",
+"cat": "food",
+"title": "Raohe Night Market",
+"why": "One long street of food stalls. Famous pepper buns at the temple gate. Easy to walk, hard to get lost.",
+"area": "Songshan",
+"time": "1.5 hrs",
+"effort": 1,
+"rain": false,
+"cost": "NT$200 to 400 pp",
+"slot": "evening",
+"getting": "MRT Green line to Songshan, exit 5. 25 min.",
+"hours": "About 5pm to midnight",
+"note": "Pepper bun queue is worth it. Ciyou Temple at the entrance lights up at night.",
+"closed": [],
+"link": "https://www.travel.taipei/en/attraction/details/1519",
+"group": "Food",
+"ll": [
+25.05068,
+121.57598
+],
+"vibe": "classic",
+"zh": "饒河街觀光夜市",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Raohe%20Night%20Market%20Taipei",
+"mapq": "Raohe Night Market Taipei",
+"tags": [
+"food",
+"night"
+],
+"for": [
+"dad",
+"callum"
+],
+"photos": [
+{
+"src": "img/raohe-k1.jpg",
+"credit": "Fauzty, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:East_Entrance_of_Raohe_Street_Night_Market_20060118_night.jpg",
+"kind": "commons"
+},
+{
+"src": "img/raohe-k2.jpg",
+"credit": "NevinThompson, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Raohe_Street_Night_Market_gate,_Taipei,_June_2019.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "kzhkjbUMDX0",
+"s": 0,
+"t": "5 MUST TRY Raohe Night Market Michelin Taiwanese Street Foods 2025| How to Order like a PRO!",
+"c": "PhatLife Project",
+"note": ""
+}
+},
+{
+"id": "ningxia",
+"cat": "food",
+"title": "Ningxia Night Market",
+"why": "Smaller and more local than the famous ones. Oyster omelette, taro balls, braised pork rice.",
+"area": "Datong",
+"time": "1 hr",
+"effort": 1,
+"rain": false,
+"cost": "NT$150 to 300 pp",
+"slot": "evening",
+"getting": "MRT to Zhongshan or Shuanglian, 10 min walk.",
+"hours": "About 5pm to midnight",
+"note": "Pairs with Dihua Street.",
+"closed": [],
+"link": "https://www.travel.taipei/en/attraction/details/1537",
+"group": "Food",
+"ll": [
+25.05619,
+121.51522
+],
+"vibe": "local",
+"zh": "寧夏夜市",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Ningxia%20Night%20Market%20Taipei",
+"mapq": "Ningxia Night Market Taipei",
+"tags": [
+"food",
+"night"
+],
+"for": [],
+"photos": [
+{
+"src": "img/ningxia-k1.jpg",
+"credit": "迷惘的人生, CC BY-SA 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:Ningxia_Night_Market_20250520.jpg",
+"kind": "commons"
+},
+{
+"src": "img/ningxia-k2.jpg",
+"credit": "istolethetv from NYC, USA, CC BY 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:Oyster_omelette,_Taipei,_Taiwan._(8447333000)_(2).jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "hAb8Xk1aCC8",
+"s": 0,
+"t": "5 MUST TRY Ningxia Night Market Michelin Taiwanese Street Foods 2025| WATCH to Order like a Local!",
+"c": "PhatLife Project",
+"note": ""
+}
+},
+{
+"id": "shilin-nm",
+"cat": "food",
+"title": "Shilin Night Market",
+"why": "The biggest and most famous. Fried chicken the size of your face, games, shopping.",
+"area": "Shilin",
+"time": "2 hrs",
+"effort": 1,
+"rain": false,
+"cost": "NT$200 to 400 pp",
+"slot": "evening",
+"getting": "MRT Red line to Jiantan (not Shilin). 25 min.",
+"hours": "About 4pm to midnight",
+"note": "Busy and a bit touristy. Raohe is easier for a first night market.",
+"closed": [],
+"link": "https://www.travel.taipei/en/attraction/details/1525",
+"group": "Food",
+"ll": [
+25.08839,
+121.5243
+],
+"vibe": "classic",
+"zh": "士林夜市",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Shilin%20Night%20Market%20Taipei",
+"mapq": "Shilin Night Market Taipei",
+"tags": [
+"food",
+"night"
+],
+"for": [],
+"photos": [
+{
+"src": "img/shilin-nm-k1.jpg",
+"credit": "Exec8, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Shilin_Night_Market_02.jpg",
+"kind": "commons"
+},
+{
+"src": "img/shilin-nm-k2.jpg",
+"credit": "Aristorkle, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Lady_selling_corndogs_in_Shilin_Night_Market.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "fpbqNtZYCWY",
+"s": 0,
+"t": "Shilin Night Market Cheap Eats Tour | Michelin Bib Gourmand 2025",
+"c": "PhatLife Project",
+"note": ""
+}
+},
+{
+"id": "shida-nm",
+"cat": "food",
+"title": "Shida night market",
+"why": "Student area near Da'an. Cheap eats, small shops, low key.",
+"area": "Da'an",
+"time": "1 hr",
+"effort": 1,
+"rain": false,
+"cost": "NT$150 to 300 pp",
+"slot": "evening",
+"getting": "MRT to Taipower Building, or walk.",
+"hours": "About 5pm to 11pm",
+"note": "",
+"closed": [],
+"link": "https://www.google.com/maps/search/?api=1&query=Shida+Night+Market",
+"group": "Food",
+"ll": [
+25.02416,
+121.52914
+],
+"vibe": "local",
+"zh": "師大夜市",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Shida%20night%20market%20Taipei",
+"mapq": "Shida night market Taipei",
+"tags": [
+"food"
+],
+"for": [],
+"photos": [
+{
+"src": "img/shida-nm-k1.jpg",
+"credit": "Kinden Kuo, CC BY-SA 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:%E5%B8%AB%E5%A4%A7%E5%A4%9C%E5%B8%82_-_2975218708.jpg",
+"kind": "commons"
+},
+{
+"src": "img/shida-nm-k2.jpg",
+"credit": "NevinThompson, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Dumplings_and_sauces,_Raohe_Street_Night_Market,_Taipei,_June_2019.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "99YCP6UVDq4",
+"s": 0,
+"t": "Shida Night Market | Taipei, Taiwan's Trendiest Market",
+"c": "Itchy Feet",
+"note": ""
+}
+},
+{
+"id": "breakfast",
+"cat": "food",
+"title": "Taiwanese breakfast",
+"why": "Warm soy milk, egg crepes and fried dough. Fuhang Soy Milk is the famous one. Locals eat this every day.",
+"area": "Zhongzheng",
+"time": "45 min",
+"effort": 1,
+"rain": true,
+"cost": "NT$100 pp",
+"slot": "morning",
+"getting": "Fuhang is at Shandao Temple MRT. Many local shops near Da'an too.",
+"hours": "Early, about 5:30am to 12:30pm",
+"note": "Fuhang is closed Mondays. Queue moves fast.",
+"closed": [],
+"link": "https://www.google.com/maps/search/?api=1&query=Fuhang+Soy+Milk",
+"group": "Food",
+"ll": [
+25.04421,
+121.52477
+],
+"vibe": "local",
+"zh": "阜杭豆漿",
+"zhAddr": "臺北市中正區忠孝東路一段108號2樓",
+"maps": "https://www.google.com/maps/search/?api=1&query=Fuhang%20Soy%20Milk%20Taipei",
+"mapq": "臺北市中正區忠孝東路一段108號2樓",
+"tags": [
+"food"
+],
+"for": [],
+"photos": [
+{
+"src": "img/breakfast-k1.jpg",
+"credit": "Hauskyg YWICAORP, CC0",
+"link": "https://commons.wikimedia.org/wiki/File:TW_TP_%E5%8F%B0%E5%8C%97_Taipei_%E8%8F%AF%E5%B1%B1%E5%B8%82%E5%A0%B4_HauShan_Market_Food_Court_%E9%98%9C%E6%9D%AD%E8%B1%86%E6%B5%86%E5%BA%97_Fu_Hang_Soy_Milk_Congee_Breakfast_shop_March_2024_R12S_141.jpg",
+"kind": "commons"
+},
+{
+"src": "img/breakfast-k2.jpg",
+"credit": "Unknown, CC BY 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:P1090831.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "zQfEE6X0qjs",
+"s": 0,
+"t": "Taiwan's Most Iconic Breakfast Spot Serves 1000 People an Hour | Street Eats | Bon Appétit",
+"c": "Bon Appétit",
+"note": ""
+}
+},
+{
+"id": "beef-noodle",
+"cat": "food",
+"title": "Beef noodle soup",
+"why": "Taiwan's national comfort food. Rich braised beef on thick noodles. Perfect for a cool damp day.",
+"area": "Da'an",
+"time": "45 min",
+"effort": 1,
+"rain": true,
+"cost": "NT$250 to 400 pp",
+"slot": "afternoon",
+"getting": "Yongkang Beef Noodles is near Dongmen.",
+"hours": "About 11am to 9pm",
+"note": "",
+"closed": [],
+"link": "https://www.google.com/maps/search/?api=1&query=Yongkang+Beef+Noodles",
+"group": "Food",
+"ll": [
+25.03292,
+121.52808
+],
+"vibe": "local",
+"zh": "牛肉麵",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Yongkang%20Beef%20Noodles%20Taipei",
+"mapq": "Yongkang Beef Noodles Taipei",
+"tags": [
+"food"
+],
+"for": [
+"dad"
+],
+"photos": [
+{
+"src": "img/beef-noodle-k1.jpg",
+"credit": "midnightbreakfastcafe, CC BY 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:Taiwanese_Beef_Noodle_Soup_from_%E7%A9%86%E8%A8%98%E7%89%9B%E8%82%89%E9%BA%B5_MuJI_Beef_Noodles_Soup_in_Taipei.jpg",
+"kind": "commons"
+},
+{
+"src": "img/beef-noodle-k2.jpg",
+"credit": "NevinThompson, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Taiwanese_beef_noodle_soup,_Taipei,_May_2019.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "RIli5_tyNW8",
+"s": 0,
+"t": "The Best Beef Noodle Spot in Taiwan Will Make Your Mouth Water | Street Eats | Bon Appétit",
+"c": "Bon Appétit",
+"note": ""
+}
+},
+{
+"id": "tea-house",
+"cat": "culture",
+"title": "Traditional tea house",
+"why": "Sit down for a proper Taiwanese oolong tea ceremony. Calm, slow, and they'll show you how.",
+"area": "Da'an",
+"time": "1.5 hrs",
+"effort": 1,
+"rain": true,
+"cost": "NT$400 to 700 pp",
+"slot": "afternoon",
+"getting": "Several near Yongkang Street and Dongmen.",
+"hours": "Roughly 11am to 8pm",
+"note": "Wistaria Tea House was closed for renovation into 2026. Check before going.",
+"closed": [],
+"link": "https://www.google.com/maps/search/?api=1&query=tea+house+Da%27an+Taipei",
+"group": "Culture",
+"ll": [
+25.03246,
+121.52973
+],
+"vibe": "local",
+"zh": "茶館",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=tea%20house%20Yongkang%20Street%20Taipei",
+"mapq": "tea house Yongkang Street Taipei",
+"tags": [
+"culture",
+"food",
+"pamper"
+],
+"for": [
+"mum"
+],
+"photos": [
+{
+"src": "img/tea-house-k1.jpg",
+"credit": "ume-y, CC BY 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:A-Mei_Tea_House_in_Jiufen.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "W659LMR1D5Y",
+"s": 0,
+"t": "Taiwan Tea Ceremony",
+"c": "Yellow Productions",
+"note": ""
+}
+},
+{
+"id": "bubble-tea",
+"cat": "food",
+"title": "Bubble tea, at the source",
+"why": "It was invented here. Try a brown sugar milk with fresh tapioca from a proper shop.",
+"area": "Anywhere",
+"time": "15 min",
+"effort": 1,
+"rain": true,
+"cost": "NT$60 to 90",
+"slot": "afternoon",
+"getting": "Every corner.",
+"hours": "All day",
+"note": "Ask for less sugar (shao tang). Full sugar is very sweet.",
+"closed": [],
+"link": "https://en.wikipedia.org/wiki/Bubble_tea",
+"group": "Food",
+"ll": [
+25.03246,
+121.52973
+],
+"vibe": "local",
+"zh": "珍珠奶茶",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=bubble%20tea%20Yongkang%20Street%20Taipei",
+"mapq": "bubble tea Yongkang Street Taipei",
+"tags": [
+"food"
+],
+"for": [
+"ailish"
+],
+"photos": [
+{
+"src": "img/bubble-tea-k2.jpg",
+"credit": "~delta, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Brown_sugar_boba_tea_at_Boba_Heaven,_downtown_Evanston,_IL.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "DF-bgn4ysNU",
+"s": 0,
+"t": "Taiwanese Brown Sugar Bubble Milk Tea - Taiwan street food",
+"c": "Soon Films 순필름",
+"note": "How brown sugar bubble tea is made"
+}
+},
+{
+"id": "eslite",
+"cat": "culture",
+"title": "Eslite bookstore Xinyi",
+"why": "A big beautiful bookstore with design goods, food and a view of the lights. Locals spend hours here.",
+"area": "Xinyi",
+"time": "1 hr",
+"effort": 1,
+"rain": true,
+"cost": "Free",
+"slot": "afternoon",
+"getting": "MRT to City Hall, 5 min walk.",
+"hours": "Roughly 11am to 10pm",
+"note": "",
+"closed": [],
+"link": "https://www.eslite.com/",
+"group": "Culture",
+"ll": [
+25.04464,
+121.56188
+],
+"vibe": "local",
+"zh": "誠品信義店",
+"zhAddr": "臺北市信義區松高路11號",
+"maps": "https://www.google.com/maps/search/?api=1&query=Eslite%20bookstore%20Xinyi%20Taipei",
+"mapq": "臺北市信義區松高路11號",
+"tags": [
+"shop"
+],
+"for": [],
+"photos": [
+{
+"src": "img/eslite-k2.jpg",
+"credit": "Wpcpey, CC BY 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:Eslite_Bookstore_Dunnan_Interior_201507.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "DW7cGx7opsY",
+"s": 0,
+"t": "World's Coolest Bookstore is in Taiwan🇹🇼?!😲 #誠品書店 #Eslite Bookstore #vlog",
+"c": "Kei in Taiwan",
+"note": ""
+}
+},
+{
+"id": "hot-spring-private",
+"cat": "pamper",
+"title": "Private hot spring room",
+"why": "Rent a private hot spring bath by the hour. Great for a cold wet day and no need to share with strangers.",
+"area": "Beitou",
+"time": "2 hrs",
+"effort": 1,
+"rain": true,
+"cost": "NT$1,000 to 3,000 per room",
+"slot": "afternoon",
+"getting": "MRT Red line to Beitou, change to Xinbeitou. 40 min.",
+"hours": "Most hotels 9am to 10pm",
+"note": "Book ahead for the 25th to 27th. The cheap public outdoor pool was being rebuilt; reopening due late July 2026, not yet confirmed.",
+"closed": [],
+"link": "https://www.travel.taipei/en/attraction/beitou",
+"group": "Pamper",
+"ll": [
+25.13696,
+121.50317
+],
+"vibe": "local",
+"zh": "北投 溫泉 湯屋",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=private%20hot%20spring%20Beitou",
+"mapq": "private hot spring Beitou",
+"tags": [
+"pamper"
+],
+"for": [],
+"photos": [
+{
+"src": "img/hot-spring-private-2.jpg",
+"credit": "Alfred Twu, CC0",
+"link": "https://commons.wikimedia.org/wiki/File:Taipei-metro-xinbeitou-line.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "AtHDRd6ICdo",
+"s": 0,
+"t": "A Night in Beitou for Onsen Lovers: Private Hot Spring Stay in Taipei",
+"c": "Pathfinding Travel",
+"note": ""
+}
+},
+{
+"id": "taipei-zoo",
+"cat": "sights",
+"title": "Taipei Zoo",
+"why": "Big, cheap, well run. Pandas and koalas. Pairs with the Maokong Gondola next door.",
+"area": "Wenshan",
+"time": "2 to 3 hrs",
+"effort": 2,
+"rain": false,
+"cost": "NT$60 pp",
+"slot": "morning",
+"getting": "MRT Brown line to Taipei Zoo, 20 min.",
+"hours": "9am to 5pm",
+"note": "Lots of walking. Shuttle train inside helps.",
+"closed": [],
+"link": "https://www.zoo.gov.taipei/",
+"group": "Culture",
+"ll": [
+24.99535,
+121.58615
+],
+"vibe": "classic",
+"zh": "臺北市立動物園",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Taipei%20Zoo%20Taipei",
+"mapq": "Taipei Zoo Taipei",
+"tags": [
+"outdoors"
+],
+"for": [],
+"photos": [
+{
+"src": "img/taipei-zoo-k1.jpg",
+"credit": "Yu tptw, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Taipei_Zoo_Entrance.jpg",
+"kind": "commons"
+},
+{
+"src": "img/taipei-zoo-k2.jpg",
+"credit": "Ralff Nestor Nacor, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Giant_Panda_House,_Taipei_Zoo,_Dec_2024_(2).jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "sOZ187rIxhI",
+"s": 0,
+"t": "A day with Taiwan’s pandas | Behind the scenes at Taipei Zoo",
+"c": "Taiwan News",
+"note": ""
+}
+},
+{
+"id": "maokong",
+"cat": "daytrip",
+"title": "Maokong Gondola and tea hills",
+"why": "A glass-floor cable car up into tea plantations. Tea houses with views back over the city.",
+"area": "Wenshan",
+"time": "Half day",
+"effort": 2,
+"rain": false,
+"cost": "Gondola NT$120 one way",
+"slot": "afternoon",
+"getting": "MRT Brown line to Taipei Zoo, gondola from there.",
+"hours": "9am to 9pm weekends, earlier close weekdays. Closed Mondays.",
+"note": "Closed Mon Dec 28. Gondola stops in high wind or storms. 2026 maintenance was in June, so December should be clear.",
+"closed": [
+"28"
+],
+"link": "https://english.gondola.taipei/",
+"group": "Day trip",
+"ll": [
+24.96886,
+121.5883
+],
+"vibe": "classic",
+"zh": "貓空纜車 動物園站",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Maokong%20Gondola%20and%20tea%20hills%20Taipei",
+"mapq": "Maokong Gondola and tea hills Taipei",
+"tags": [
+"culture",
+"outdoors"
+],
+"for": [],
+"photos": [
+{
+"src": "img/maokong-k1.jpg",
+"credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Maokong-Gondola-01.jpg",
+"kind": "commons"
+},
+{
+"src": "img/maokong-k2.jpg",
+"credit": "lumoplank, CC0",
+"link": "https://commons.wikimedia.org/wiki/File:Maokong,_Taipei_-_Maokong5086.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "cIK841Gl5Zk",
+"s": 0,
+"t": "Riding the Maokong Gondola | Tea Tasting & Local Food in Taipei 🍵",
+"c": "Jamie Headington",
+"note": ""
+}
+},
+{
+"id": "jiufen",
+"cat": "daytrip",
+"title": "Jiufen old street",
+"why": "Hillside gold-mining town with red lanterns, tea houses and views to the sea. Magical at dusk.",
+"area": "New Taipei, northeast coast",
+"time": "Half to full day",
+"effort": 2,
+"rain": false,
+"cost": "Bus about NT$100 each way",
+"slot": "afternoon",
+"getting": "Bus 1062 from Zhongxiao Fuxing MRT, about 75 to 90 min. Or taxi/driver for four.",
+"hours": "Shops roughly 10am to 8pm",
+"note": "Very crowded on the 25th to 27th. Lots of stairs in narrow lanes. A hired driver makes it far easier for four.",
+"closed": [],
+"link": "https://www.taipeitourism.org/jiufen-day-trip/",
+"group": "Day trip",
+"ll": [
+25.10862,
+121.84443
+],
+"vibe": "classic",
+"zh": "九份老街",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Jiufen%20old%20street%20Taipei",
+"mapq": "Jiufen old street Taipei",
+"tags": [
+"culture"
+],
+"for": [],
+"photos": [
+{
+"src": "img/jiufen-k1.jpg",
+"credit": "Another Believer, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Jiufen,_November_27,_2024_-_181.jpg",
+"kind": "commons"
+},
+{
+"src": "img/jiufen-k2.jpg",
+"credit": "Another Believer, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Jiufen_Qingyun_Temple,_Taiwan,_2024.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "mC5zbw4HO3o",
+"s": 90,
+"t": "Jiufen Old Street Night Market Taiwan Tour 4K",
+"c": "Island Hopper TV Travel Highlights",
+"note": ""
+}
+},
+{
+"id": "shifen",
+"cat": "daytrip",
+"title": "Shifen sky lanterns and waterfall",
+"why": "Paint your wishes on a paper lantern and let it go over the railway tracks. Then a short walk to a wide waterfall.",
+"area": "Pingxi, New Taipei",
+"time": "Half day",
+"effort": 2,
+"rain": false,
+"cost": "Lantern NT$200 to 250",
+"slot": "morning",
+"getting": "Train to Ruifang, change to the little Pingxi line. Or a driver.",
+"hours": "Old street all day. Waterfall 9am to 4:30pm.",
+"note": "Easy to combine with Jiufen in one day with a driver. Pingxi line trains about once an hour.",
+"closed": [],
+"link": "https://newtaipei.travel/en/tour/200",
+"group": "Day trip",
+"ll": [
+25.04109,
+121.77525
+],
+"vibe": "classic",
+"zh": "十分老街",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Shifen%20sky%20lanterns%20and%20waterfall%20Taipei",
+"mapq": "Shifen sky lanterns and waterfall Taipei",
+"tags": [
+"outdoors"
+],
+"for": [],
+"photos": [
+{
+"src": "img/shifen-k1.jpg",
+"credit": "xiquinhosilva, CC BY 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:TRA_DRC1029_and_Pingxi_Sky_Lanterns_at_Shifen_Old_Street_20171028.jpg",
+"kind": "commons"
+},
+{
+"src": "img/shifen-k2.jpg",
+"credit": "MiNe, CC BY 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:TRA_DR1000_passing_Shifen_Old_Street_(6425796957).jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "wT_5JP3TvHM",
+"s": 0,
+"t": "SHIFEN SKY LANTERN FESTIVAL 🇹🇼 | Taiwan’s Most Magical Night Experience",
+"c": "The Daily Phil",
+"note": ""
+}
+},
+{
+"id": "houtong",
+"cat": "daytrip",
+"title": "Houtong cat village",
+"why": "An old mining village that's now home to dozens of friendly cats. On the way to Shifen.",
+"area": "Ruifang, New Taipei",
+"time": "1 hr",
+"effort": 2,
+"rain": false,
+"cost": "Free",
+"slot": "morning",
+"getting": "Train stop on the way to Shifen.",
+"hours": "Daytime",
+"note": "Skip if they don't like cats.",
+"closed": [],
+"link": "https://newtaipei.travel/en/",
+"group": "Day trip",
+"ll": [
+25.08702,
+121.82721
+],
+"vibe": "local",
+"zh": "猴硐貓村",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Houtong%20cat%20village%20Taipei",
+"mapq": "Houtong cat village Taipei",
+"tags": [
+"culture",
+"outdoors"
+],
+"for": [],
+"photos": [
+{
+"src": "img/houtong-k1.jpg",
+"credit": "4300streetcar, CC BY 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Black_cat_at_Houtong_Cat_Village_February_2026.jpg",
+"kind": "commons"
+},
+{
+"src": "img/houtong-k2.jpg",
+"credit": "Chainwit., CC BY 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Houtong_Station_-_walkway_to_platforms_(2025)_-_img.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "x1CDtTBRUEE",
+"s": 0,
+"t": "Life Inside The Incredible Cat Village In Taiwan",
+"c": "Caters Clips",
+"note": ""
+}
+},
+{
+"id": "tamsui",
+"cat": "daytrip",
+"title": "Tamsui waterfront",
+"why": "Seaside town at the end of the Red line. Old Spanish fort, street food, and the best sunset near Taipei.",
+"area": "Tamsui",
+"time": "Half day",
+"effort": 1,
+"rain": false,
+"cost": "MRT about NT$50",
+"slot": "afternoon",
+"getting": "MRT Red line to the end, about 45 min.",
+"hours": "Fort San Domingo 9:30am to 5pm (closed first Monday of month)",
+"note": "Easy, flat, no booking. Good low-effort day.",
+"closed": [],
+"link": "https://www.travel.taipei/en/attraction/details/1495",
+"group": "Day trip",
+"ll": [
+25.16962,
+121.44098
+],
+"vibe": "classic",
+"zh": "淡水老街",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Tamsui%20waterfront%20Taipei",
+"mapq": "Tamsui waterfront Taipei",
+"tags": [
+"culture"
+],
+"for": [
+"mum",
+"dad",
+"ailish"
+],
+"photos": [
+{
+"src": "img/tamsui-k1.jpg",
+"credit": "4300streetcar, CC BY 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Tamsui_Lover%27s_Bridge_at_sunset_March_2026_1.jpg",
+"kind": "commons"
+},
+{
+"src": "img/tamsui-k2.jpg",
+"credit": "lienyuan lee, CC BY 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:%E7%B4%85%E6%AF%9B%E5%9F%8E_Fort_San_Domingo_-_panoramio_(2).jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "feb0j5IB480",
+"s": 120,
+"t": "Tamsui, Taiwan: A Late Afternoon and Sunset by the Ocean",
+"c": "Led Zippo",
+"note": ""
+}
+},
+{
+"id": "yangmingshan",
+"cat": "daytrip",
+"title": "Yangmingshan grasslands",
+"why": "Volcanic mountains right above the city. Qingtiangang is open grassland with grazing water buffalo and an easy loop.",
+"area": "Yangmingshan",
+"time": "Half day",
+"effort": 2,
+"rain": false,
+"cost": "Bus NT$15 to 30",
+"slot": "morning",
+"getting": "Bus S15 from Jiantan MRT straight to Qingtiangang, about 75 min. Taxi is simpler.",
+"hours": "Park always open. Visitor centres 8:30am to 4:30pm.",
+"note": "Colder, windier and foggier than the city. Bring layers. Skip if the forecast is bad, you'll see nothing.",
+"closed": [],
+"link": "https://www.yms.gov.tw/eng/",
+"group": "Day trip",
+"ll": [
+25.16738,
+121.57395
+],
+"vibe": "local",
+"zh": "陽明山國家公園",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Yangmingshan%20grasslands%20Taipei",
+"mapq": "Yangmingshan grasslands Taipei",
+"tags": [
+"outdoors"
+],
+"for": [],
+"photos": [
+{
+"src": "img/yangmingshan-k1.jpg",
+"credit": "Unknown authorUnknown author, Attribution",
+"link": "https://commons.wikimedia.org/wiki/File:Water_buffalo_on_Qingtiangang_Grassland_2021-01-04.jpg",
+"kind": "commons"
+},
+{
+"src": "img/yangmingshan-2.jpg",
+"credit": "James Wu, CC BY-SA 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:Qingtiangang_with_sky.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "hmwCrUrzvXI",
+"s": 0,
+"t": "Hiking Lush Grasslands: Jinshan to Yangmingshan｜Ep. 18 | City Escape",
+"c": "Taiwan Food & Travel",
+"note": ""
+}
+},
+{
+"id": "xiaoyoukeng",
+"cat": "daytrip",
+"title": "Xiaoyoukeng steam vents",
+"why": "Yellow sulfur rocks and steam pouring out of the mountain. Short boardwalk, feels like another planet.",
+"area": "Yangmingshan",
+"time": "45 min",
+"effort": 1,
+"rain": false,
+"cost": "Free",
+"slot": "afternoon",
+"getting": "Bus 108 inside the park, or 1717 from Jiantan.",
+"hours": "Daytime",
+"note": "Strong sulfur smell. Pairs with Qingtiangang.",
+"closed": [],
+"link": "https://www.yms.gov.tw/eng/",
+"group": "Day trip",
+"ll": [
+25.17719,
+121.54731
+],
+"vibe": "classic",
+"zh": "小油坑",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Xiaoyoukeng%20steam%20vents%20Taipei",
+"mapq": "Xiaoyoukeng steam vents Taipei",
+"tags": [
+"outdoors"
+],
+"for": [],
+"photos": [
+{
+"src": "img/xiaoyoukeng-k1.jpg",
+"credit": "Peellden, CC BY-SA 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:Xiao_You_Keng_Fumarole.jpg",
+"kind": "commons"
+},
+{
+"src": "img/xiaoyoukeng-k2.jpg",
+"credit": "lumoplank, CC0",
+"link": "https://commons.wikimedia.org/wiki/File:Yangmingshan_National_Park,_Part_I_-_Yangmingshan4989.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "wJOXt0hiyoA",
+"s": 0,
+"t": "[Yangmingshan National Park] Xiaoyoukeng",
+"c": "陽明山國家公園管理處INFO",
+"note": ""
+}
+},
+{
+"id": "beitou",
+"cat": "daytrip",
+"title": "Beitou hot spring town",
+"why": "A Japanese-era spa town on the MRT. Steaming Thermal Valley, a wooden library, and hot spring baths.",
+"area": "Beitou",
+"time": "Half day",
+"effort": 1,
+"rain": true,
+"cost": "Free to walk, baths extra",
+"slot": "afternoon",
+"getting": "MRT Red line to Beitou, change to Xinbeitou. 40 min.",
+"hours": "Thermal Valley 9am to 5pm, closed Mondays.",
+"note": "The Hot Spring Museum has been closed since Nov 9. Thermal Valley closed Mon Dec 28. Library has the same Monday closure.",
+"closed": [
+"28"
+],
+"link": "https://www.travel.taipei/en/attraction/beitou",
+"group": "Day trip",
+"ll": [
+25.13805,
+121.51181
+],
+"vibe": "classic",
+"zh": "新北投",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Beitou%20hot%20spring%20town%20Taipei",
+"mapq": "Beitou hot spring town Taipei",
+"tags": [
+"pamper"
+],
+"for": [],
+"photos": [
+{
+"src": "img/beitou-k1.jpg",
+"credit": "GiveMeMollusks, CC0",
+"link": "https://commons.wikimedia.org/wiki/File:Thermal_Valley_in_Beitou.jpg",
+"kind": "commons"
+},
+{
+"src": "img/beitou-k2.jpg",
+"credit": "臺北旅遊網, Attribution",
+"link": "https://commons.wikimedia.org/wiki/File:Beitou_Hot_Spring_Museum_and_TPL_Beitou_Branch_aerial_photograph_20210818.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "6NUu4OaQwRo",
+"s": 0,
+"t": "Taiwan Beitou Budget Day Trip - Thermal Valley, Hot Spring Museum, Beitou Public Library",
+"c": "Saki Lin",
+"note": ""
+}
+},
+{
+"id": "yehliu",
+"cat": "daytrip",
+"title": "Yehliu rock formations",
+"why": "Strange mushroom-shaped rocks along the sea, including the famous Queen's Head.",
+"area": "North coast",
+"time": "Half day",
+"effort": 2,
+"rain": false,
+"cost": "NT$120 pp",
+"slot": "morning",
+"getting": "Bus 1815 from Taipei Main Station, about 90 min. Easier by driver with Jiufen.",
+"hours": "8am to 5pm",
+"note": "Very windy in winter. Best as part of a driver day: Yehliu, Jiufen, Shifen.",
+"closed": [],
+"link": "https://www.ylgeopark.org.tw/en/",
+"group": "Day trip",
+"ll": [
+25.21135,
+121.69638
+],
+"vibe": "classic",
+"zh": "野柳地質公園",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Yehliu%20rock%20formations%20Taipei",
+"mapq": "Yehliu rock formations Taipei",
+"tags": [
+"outdoors"
+],
+"for": [],
+"photos": [
+{
+"src": "img/yehliu-k1.jpg",
+"credit": "CEphoto, Uwe Aranas, CC BY-SA 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:Yehliu_Taiwan_GeoPark-01.jpg",
+"kind": "commons"
+},
+{
+"src": "img/yehliu-k2.jpg",
+"credit": "lumoplank, CC0",
+"link": "https://commons.wikimedia.org/wiki/File:Yehliu_Geopark_-_Yehliu5394.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "-tXZRJPXWH8",
+"s": 0,
+"t": "Yehliu Geopark Travel Guide | Top Things to See & Do in Northern Taiwan",
+"c": "Puri and Sue",
+"note": ""
+}
+},
+{
+"id": "driver-day",
+"cat": "daytrip",
+"title": "Hire a driver for the coast",
+"why": "One car for four people, door to door. Yehliu, Jiufen and Shifen in one day without changing trains.",
+"area": "North coast",
+"time": "8 to 10 hrs",
+"effort": 1,
+"rain": true,
+"cost": "About NT$4,000 to 6,000 per car",
+"slot": "morning",
+"getting": "Pickup from the hotel.",
+"hours": "You choose",
+"note": "Book on Klook or KKday a week ahead for holiday dates. Easiest way to do day trips with parents.",
+"closed": [],
+"link": "https://www.klook.com/en-CA/city/19-taipei-things-to-do/",
+"group": "Day trip",
+"ll": [
+25.10862,
+121.84443
+],
+"vibe": "classic",
+"zh": "包車一日遊",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Jiufen%20Old%20Street",
+"mapq": "Jiufen Old Street",
+"tags": [
+"outdoors"
+],
+"for": [],
+"photos": [
+{
+"src": "img/driver-day-k1.jpg",
+"credit": "Jun Jie Yam, CC BY 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Sunset_in_Jiufen,_Taiwan_-_July_2023.jpg",
+"kind": "commons"
+},
+{
+"src": "img/driver-day-k2.jpg",
+"credit": "AngMoKio, CC BY-SA 3.0",
+"link": "https://commons.wikimedia.org/wiki/File:Keelung_coast_amk.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "9UMWv15ak2w",
+"s": 0,
+"t": "Taiwan North Coast DIY Tour | Yehliu Geopark, Jiufen Old Street, Houtong Cat Village, Shifen 🇹🇼 ",
+"c": "Kimmystry",
+"note": ""
+}
+},
+{
+"id": "wulai",
+"cat": "daytrip",
+"title": "Wulai village",
+"why": "Indigenous Atayal village in the mountains south of Taipei. River hot springs, a waterfall and a little train.",
+"area": "Wulai",
+"time": "Half day",
+"effort": 2,
+"rain": false,
+"cost": "Bus NT$15",
+"slot": "afternoon",
+"getting": "Bus 849 from Xindian MRT, 40 min.",
+"hours": "Daytime",
+"note": "Check road conditions after heavy rain.",
+"closed": [],
+"link": "https://newtaipei.travel/en/",
+"group": "Day trip",
+"ll": [
+24.84752,
+121.55236
+],
+"vibe": "local",
+"zh": "烏來老街",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Wulai%20village%20Taipei",
+"mapq": "Wulai village Taipei",
+"tags": [
+"outdoors"
+],
+"for": [],
+"photos": [
+{
+"src": "img/wulai-k2.jpg",
+"credit": "Abasaa, Public domain",
+"link": "https://commons.wikimedia.org/wiki/File:Wulai_Old_Street_01.JPG",
+"kind": "commons"
+},
+{
+"src": "img/wulai-2.jpg",
+"credit": "阿道, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Wulai_Waterfall-02.2023-09-12.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "276W1hNIfU0",
+"s": 0,
+"t": "Day trip TAIPEI to WULAI Waterfall & Old Street | MUST VISIT IN TAIWAN 🇹🇼",
+"c": "Vanessa Huang",
+"note": ""
+}
+},
+{
+"id": "keelung-nm",
+"cat": "daytrip",
+"title": "Keelung night market",
+"why": "Port city night market under yellow lanterns. Seafood heaven.",
+"area": "Keelung",
+"time": "Evening",
+"effort": 1,
+"rain": false,
+"cost": "NT$300 pp",
+"slot": "evening",
+"getting": "Train from Taipei Main, 45 min. Good on the way back from a coast day.",
+"hours": "About 5pm to midnight",
+"note": "",
+"closed": [],
+"link": "https://www.travel.taipei/en/",
+"group": "Day trip",
+"ll": [
+25.12906,
+121.74391
+],
+"vibe": "local",
+"zh": "基隆廟口夜市",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Keelung%20night%20market%20Taipei",
+"mapq": "Keelung night market Taipei",
+"tags": [
+"food"
+],
+"for": [],
+"photos": [
+{
+"src": "img/keelung-nm-k1.jpg",
+"credit": "Bigmorr, CC0",
+"link": "https://commons.wikimedia.org/wiki/File:Keelung_Miaokou_Night_Market_Entrance_20240215.jpg",
+"kind": "commons"
+},
+{
+"src": "img/keelung-nm-k2.jpg",
+"credit": "lumoplank, CC0",
+"link": "https://commons.wikimedia.org/wiki/File:Keelung_-_Keelung5406.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "azO6cz1dcMw",
+"s": 0,
+"t": "TOP 5 KEELUNG NIGHT MARKET MUST TRY FOODS | 基隆廟口夜市必吃TOP5",
+"c": "Wes Davies",
+"note": ""
+}
+},
+{
+"id": "airport-mrt",
+"cat": "practical",
+"title": "Airport to the city",
+"why": "Taoyuan Airport MRT express to Taipei Main in 35 to 40 min, then a short taxi. Or one taxi straight there.",
+"area": "Taoyuan",
+"time": "1 to 1.5 hrs",
+"effort": 1,
+"rain": true,
+"cost": "MRT NT$150 pp, taxi about NT$1,200 to 1,500",
+"slot": "any",
+"getting": "Purple express train. With luggage and four people, a taxi or pre-booked car is easier.",
+"hours": "MRT about 6am to 11:30pm",
+"note": "On the 28th leave 3 hrs before the flight. Taipei Main has in-town check-in for some airlines.",
+"closed": [],
+"link": "https://www.tymetro.com.tw/eng/",
+"group": "Practical",
+"ll": [
+24.99524,
+121.34188
+],
+"vibe": "local",
+"zh": "桃園機場捷運 台北車站",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Taoyuan%20Airport%20MRT%20Taipei%20Main%20Station",
+"mapq": "Taoyuan Airport MRT Taipei Main Station",
+"tags": [],
+"for": [],
+"photos": [
+{
+"src": "img/airport-mrt-k1.jpg",
+"credit": "Solomon203, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Taoyuan_Airport_MRT_Service,_Taoyuan_Airport_Terminal_2_20180512.jpg",
+"kind": "commons"
+},
+{
+"src": "img/airport-mrt-k2.jpg",
+"credit": "Kentaro Iemoto from Tokyo, Japan, CC BY-SA 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:Taoyuan_Airport_Terminal_2_outside_space_frames_20091024.jpg",
+"kind": "commons"
+}
+],
+"video": null
+},
+{
+"id": "babylon",
+"cat": "nightlife",
+"title": "Babylon rooftop party",
+"why": "Rooftop bar and club on top of ATT 4 FUN, right beside Taipei 101. DJs, two rooms, and the tower lit up over the dance floor.",
+"area": "Xinyi",
+"time": "Late night",
+"effort": 1,
+"rain": false,
+"cost": "Saturday Taipeimix nights have been free entry. Drinks extra.",
+"slot": "evening",
+"getting": "MRT Blue line to Taipei City Hall, 5 min walk. 11F, ATT 4 FUN, 12 Songshou Rd.",
+"hours": "Party nights usually 10pm to 4:30am, mostly Saturdays",
+"note": "Christmas week line-up isn't out yet. The regular free Saturday party would land on Sat Dec 26, fight night. Check Instagram or RA the week before.",
+"closed": [],
+"link": "https://ra.co/events/2514089",
+"group": "Night out",
+"ll": [
+25.03532,
+121.56604
+],
+"vibe": "local",
+"zh": "ATT 4 FUN Babylon",
+"zhAddr": "臺北市信義區松壽路12號",
+"maps": "https://www.google.com/maps/search/?api=1&query=Babylon%20ATT%204%20FUN%20Taipei",
+"mapq": "臺北市信義區松壽路12號",
+"tags": [
+"night"
+],
+"for": [
+"ailish",
+"callum"
+],
+"photos": [
+{
+"src": "img/babylon-2.jpg",
+"credit": "xiangyang17, CC BY-SA 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:Taipei_Night_Skyline_from_Hongludi_20240113.jpg",
+"kind": "commons"
+},
+{
+"src": "img/babylon-1.jpg",
+"credit": "xiquinhosilva, CC BY 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:ATT_4_Fun_in_the_rain_20120405.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "6DovXVD3aM4",
+"s": 0,
+"t": "Babylon Taipei Sky bar (Full Moon Party).台北景觀酒吧 (滿月派對)。",
+"c": "Andreas adventures.",
+"note": ""
+}
+},
+{
+"id": "maji",
+"cat": "nightlife",
+"title": "Maji Square",
+"why": "Open-air food and bar market built from shipping containers at Expo Park. Food from everywhere, live music, and big outdoor parties on holidays.",
+"area": "Yuanshan",
+"time": "2 to 4 hrs",
+"effort": 1,
+"rain": false,
+"cost": "Free to walk in. Food NT$150 to 400.",
+"slot": "evening",
+"getting": "MRT Red line to Yuanshan, exit 1, 5 min walk. About 20 min from Da'an.",
+"hours": "Park open daily 11am to 9pm. Bars and parties keep their own hours.",
+"note": "December programme isn't posted yet. They hold parties over Christmas and Dec 25 to 27 is a long weekend. Relaxed enough that everyone can come.",
+"closed": [],
+"link": "https://www.majisquare.com/en/events",
+"group": "Night out",
+"ll": [
+25.06838,
+121.52069
+],
+"vibe": "local",
+"zh": "MAJI 集食行樂 花博公園",
+"zhAddr": "臺北市中山區玉門街1號",
+"maps": "https://www.google.com/maps/search/?api=1&query=MAJI%20Square%20Taipei%20Expo%20Park",
+"mapq": "臺北市中山區玉門街1號",
+"tags": [
+"night"
+],
+"for": [
+"ailish",
+"callum"
+],
+"photos": [
+{
+"src": "img/maji-2.jpg",
+"credit": "玄史生, CC0",
+"link": "https://commons.wikimedia.org/wiki/File:Maji_Square_Entrance_20150201.jpg",
+"kind": "commons"
+},
+{
+"src": "img/maji-1.jpg",
+"credit": "Solomon203, CC BY-SA 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Maji_Square_information_and_TSIB_ATM_20190519.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "a41M8Af4CEY",
+"s": 0,
+"t": "𝗠𝗔𝗝𝗜 𝗦𝗤𝗨𝗔𝗥𝗘 𝗧𝗮𝗶𝗽𝗲𝗶 | 𝗦𝘁𝗿𝗲𝗲𝘁 𝗙𝗼𝗼𝗱, 𝗔𝗿𝘁 & 𝗪𝗲𝗲𝗸𝗲𝗻𝗱 𝗠𝗮𝗿𝗸𝗲𝘁 𝗩𝗶𝗯𝗲𝘀 𝗻𝗲𝗮𝗿 𝗬𝘂𝗮𝗻𝘀𝗵𝗮𝗻 𝗠𝗥𝗧",
+"c": "Sidestops",
+"note": ""
+}
+},
+{
+"id": "red-castle",
+"cat": "dinner",
+"title": "Red Castle 1899, Tamsui",
+"why": "A red-brick 1899 mansion up on the hill over Tamsui. Chinese and Taiwanese dinner with the river and the sunset below.",
+"area": "Tamsui",
+"time": "2 hrs",
+"effort": 2,
+"rain": true,
+"cost": "About NT$400 to 1,200 pp",
+"slot": "evening",
+"getting": "MRT Red line to Tamsui (about 45 min), then 10 min walk along Old Street and up 106 steps. Taxi to the back road if stairs are a problem.",
+"hours": "11am to 10pm. Light meals only 2pm to 5pm.",
+"note": "Book a window table for about 30 min before sunset (around 5:15pm in late December). The steps are steep and slippery when wet.",
+"closed": [],
+"link": "https://newtaipei.travel/en/attractions/detail/111606",
+"group": "Food",
+"ll": [
+25.17139,
+121.43947
+],
+"vibe": "local",
+"zh": "紅樓 淡水",
+"zhAddr": "新北市淡水區三民街2巷6號",
+"maps": "https://www.google.com/maps/search/?api=1&query=Red%20Castle%201899%20Tamsui",
+"mapq": "新北市淡水區三民街2巷6號",
+"tags": [
+"culture",
+"food"
+],
+"for": [
+"mum",
+"dad"
+],
+"photos": [
+{
+"src": "img/red-castle-1.jpg",
+"credit": "alcuin, CC BY-SA 2.0",
+"link": "https://commons.wikimedia.org/wiki/File:%E6%B7%A1%E6%B0%B4%E7%B4%85%E6%A8%93.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "F0O29J1e16g",
+"s": 0,
+"t": "Red Castle❤️紅樓☕️Tamsui🍰淡水🌄",
+"c": "山母龍Mountmom音樂美景美食療癒",
+"note": ""
+}
+},
+{
+"id": "fishermans-wharf",
+"cat": "daytrip",
+"title": "Fisherman's Wharf and Lover's Bridge",
+"why": "Tamsui's famous sunset spot where the river meets the sea. Take the little ferry there, walk the white bridge as it lights up, eat seafood on the boardwalk.",
+"area": "Tamsui",
+"time": "2 to 3 hrs",
+"effort": 1,
+"rain": false,
+"cost": "Ferry about NT$60 each way",
+"slot": "evening",
+"getting": "MRT Red line to Tamsui, then the ferry from the pier by Old Street (about 15 min). Bus or taxi back is easier after dark.",
+"hours": "Open all the time. Ferries run till early evening, check the last boat.",
+"note": "Sunset is around 5:15pm. Windy and cold in December. Pairs with Red Castle dinner or Tamsui Old Street.",
+"closed": [],
+"link": "https://newtaipei.travel/en/Attractions/Detail/111429",
+"group": "Day trip",
+"ll": [
+25.18201,
+121.41855
+],
+"vibe": "classic",
+"zh": "淡水漁人碼頭 情人橋",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Lover%27s%20Bridge%20Tamsui%20Fisherman%27s%20Wharf",
+"mapq": "Lover's Bridge Tamsui Fisherman's Wharf",
+"tags": [
+"outdoors"
+],
+"for": [
+"mum",
+"dad"
+],
+"photos": [
+{
+"src": "img/fishermans-wharf-2.jpg",
+"credit": "4300streetcar, CC BY 4.0",
+"link": "https://commons.wikimedia.org/wiki/File:Tamsui_Lover%27s_Bridge_at_sunset_March_2026_1.jpg",
+"kind": "commons"
+}
+],
+"video": {
+"v": "3BFEcSgi8-w",
+"s": 0,
+"t": "Day Trip to Tamsui (淡水) 🇹🇼 | Sunset, Ferry Ride & Lovers Bridge",
+"c": "Cody Abroad",
+"note": ""
+}
+},
+{
+"id": "ctbc-dea",
+"cat": "sport",
+"title": "CTBC DEA basketball game",
+"why": "No baseball in late December, so this is the CTBC team that's actually playing: the New Taipei CTBC DEA, away at the Taipei Taishin Mars. Loud, local, cheer squads, cheap seats.",
+"area": "Da'an",
+"time": "2.5 hrs",
+"effort": 1,
+"rain": true,
+"cost": "See FamiTicket",
+"slot": "evening",
+"getting": "Heping Basketball Gymnasium, Dunnan St. MRT Brown line to Technology Building or Liuzhangli, about 10 min walk. Close to where they're staying.",
+"hours": "Sun Dec 27, tip-off 5pm",
+"note": "Tickets on FamiTicket (Mars home games), on sale until 11am on game day. The CTBC Brothers baseball season ended in October, so this is the closest thing.",
+"closed": [
+"24",
+"25",
+"26",
+"28"
+],
+"link": "https://www.famiticket.com.tw/",
+"ll": [
+25.0275,
+121.5491
+],
+"group": "Sport",
+"vibe": "local",
+"zh": "臺北和平籃球館",
+"zhAddr": "臺北市大安區敦南街76巷28號",
+"maps": "https://www.google.com/maps/search/?api=1&query=Taipei%20Heping%20Basketball%20Gymnasium",
+"mapq": "臺北市大安區敦南街76巷28號",
+"tags": [
+"sport"
+],
+"for": [
+"dad",
+"callum"
+],
+"photos": [],
+"video": {
+"v": "SqlnXDCeMZs",
+"s": 0,
+"t": "10/25 TPBL Regular Season #1 New Taipei CTBC DEA Full Game Highlights vs. New Taipei Kings_【DEA G...",
+"c": "New Taipei CTBC DEA 新北中信特攻籃球隊",
+"note": "DEA highlights from earlier this season"
+}
+},
+{
+"id": "taiwanese-shampoo",
+"cat": "pamper",
+"title": "Taiwanese seated shampoo",
+"why": "A Taipei thing most visitors miss. You sit upright while they lather your hair into a tower of foam and massage your scalp, neck and shoulders, then rinse and blow-dry. Half an hour of pure calm.",
+"area": "Ximending",
+"time": "40 min",
+"effort": 1,
+"rain": true,
+"cost": "About NT$400 booked online",
+"slot": "afternoon",
+"getting": "Magic Beauty Ximen, 1 min from MRT Ximen exit 1.",
+"hours": "Daily, book a time slot",
+"note": "Book on KKday (free cancel up to 4 days before). Pairs well with Ximending and Longshan Temple the same afternoon.",
+"closed": [],
+"link": "https://www.kkday.com/en/product/productlist?keyword=Magic%20Beauty%20Ximen",
+"ll": [
+25.0423,
+121.5083
+],
+"group": "Pamper",
+"vibe": "local",
+"zh": "魔力美學 西門店",
+"zhAddr": "捷運西門站1號出口",
+"maps": "https://www.google.com/maps/search/?api=1&query=Magic%20Beauty%20Ximen",
+"mapq": "Magic Beauty Ximen",
+"tags": [
+"pamper"
+],
+"for": [
+"mum",
+"ailish"
+],
+"photos": [],
+"video": {
+"v": "9kd5UfGrBkg",
+"s": 0,
+"t": "老外體驗台灣髮廊洗頭有多狂: Best Hair Washing Experience Is In Taiwan?",
+"c": "Stopkiddinstudio",
+"note": "What a Taiwanese shampoo is like"
+}
+},
+{
+"id": "head-spa",
+"cat": "pamper",
+"title": "Vietnamese-style head spa",
+"why": "The longer, deeper version: lie back at a water-circulating basin for a scalp massage, hot stones and tea. The upgrade if the seated shampoo is a hit.",
+"area": "East District",
+"time": "60 to 90 min",
+"effort": 1,
+"rain": true,
+"cost": "From about NT$1,300",
+"slot": "afternoon",
+"getting": "Hama Hair Spa, East District near Zhongxiao Dunhua. Several others around Ximen.",
+"hours": "Daily by booking",
+"note": "Book on Klook a few days ahead. Christmas week fills up.",
+"closed": [],
+"link": "https://www.klook.com/activity/130420-hama-hair-spa-hair-wash-hot-stone-massage/",
+"group": "Pamper",
+"vibe": "local",
+"zh": "Hama Hair Spa 頭皮按摩",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=Hama%20Hair%20Spa%20Taipei",
+"mapq": "Hama Hair Spa Taipei",
+"tags": [
+"pamper"
+],
+"for": [
+"mum",
+"ailish"
+],
+"photos": [],
+"video": {
+"v": "Mms1roSEuuk",
+"s": 0,
+"t": "[ASMR Head Spa & Massage] - This Honey Scalp Treatment Is So Satisfying",
+"c": "HaNoi ASMR Spa",
+"note": "What a head spa is like (filmed in Hanoi, not this shop)"
+}
+},
+{
+"id": "foot-massage",
+"cat": "pamper",
+"title": "Foot massage",
+"why": "Old-school Taiwanese reflexology. Firm, sometimes painful, always worth it after a day of walking. Every street has one.",
+"area": "Anywhere",
+"time": "30 to 60 min",
+"effort": 1,
+"rain": true,
+"cost": "NT$800 to 1,200 an hour",
+"slot": "evening",
+"getting": "Plenty around Ximending, Zhongshan and near the hotel. Walk-ins usually fine.",
+"hours": "Most open late, to 11pm or later",
+"note": "Say 輕一點 (qīng yì diǎn) for softer. Good for Dad after the fight.",
+"closed": [],
+"link": "https://www.google.com/maps/search/?api=1&query=foot+massage+Taipei",
+"group": "Pamper",
+"vibe": "local",
+"zh": "腳底按摩",
+"zhAddr": null,
+"maps": "https://www.google.com/maps/search/?api=1&query=foot%20massage%20Taipei",
+"mapq": "foot massage Taipei",
+"tags": [
+"pamper",
+"night"
+],
+"for": [
+"dad"
+],
+"photos": [],
+"video": {
+"v": "IrbyRI8eVaQ",
+"s": 0,
+"t": "A Painful Taiwanese Foot Massage",
+"c": "Asiabrew",
+"note": "What a Taiwanese foot massage is like"
+}
+},
+{
+"id": "taipeieye",
+"cat": "culture",
+"title": "TaipeiEYE traditional show",
+"why": "A taste of Taiwanese stage culture made for visitors: opera, puppetry, acrobatics and more, in the old Taiwan Cement hall.",
+"area": "Zhongshan",
+"time": "1.5 hrs",
+"effort": 1,
+"rain": true,
+"cost": "Check the site",
+"slot": "evening",
+"getting": "Taiwan Cement Hall, 113 Zhongshan N Rd Sec 2 (Jinzhou St entrance). Short walk from MRT Minquan West Road or Zhongshan.",
+"hours": "Listed for Fri Dec 25 and Sat Dec 26, 8pm",
+"note": "Dates from the Ministry of Culture listing. Book on taipeieye.com or pay cash at the door; arrive early if paying at the door. Sat clashes with the fight, so Christmas night after an early dinner is the one.",
+"closed": [
+"24",
+"27",
+"28"
+],
+"link": "https://taipeieye.com/en/",
+"ll": [
+25.0597,
+121.5221
+],
+"group": "Culture",
+"vibe": "classic",
+"zh": "臺北戲棚 台泥大樓",
+"zhAddr": "臺北市中山區中山北路二段113號",
+"maps": "https://www.google.com/maps/search/?api=1&query=TaipeiEYE%20Taiwan%20Cement%20Hall",
+"mapq": "臺北市中山區中山北路二段113號",
+"tags": [
+"culture"
+],
+"for": [
+"mum"
+],
+"photos": [],
+"video": {
+"v": "ML92cA8S4Cc",
+"s": 0,
+"t": "TaipeiEYE - the show you must see in Taipei",
+"c": "臺北戲棚TaipeiEYE",
+"note": ""
+}
+},
+{
+"id": "peking-opera",
+"cat": "culture",
+"title": "Peking opera matinee",
+"why": "Full costume Chinese opera at the Taiwan Traditional Theatre Center: a comedy classic 《巴山秀才》 and a southern-style 《龍鳳呈祥》 from the Koo Foundation troupe. Big, loud, gorgeous.",
+"area": "Shilin",
+"time": "3 hrs",
+"effort": 1,
+"rain": true,
+"cost": "Check the listing",
+"slot": "afternoon",
+"getting": "Taiwan Traditional Theatre Center, a few minutes from MRT Shilin.",
+"hours": "Sat Dec 26 and Sun Dec 27, 2:30pm",
+"note": "From the Ministry of Culture listing. Sunday works: then Shilin Night Market is right there for dinner.",
+"closed": [
+"24",
+"25",
+"28"
+],
+"link": "https://tttc.culture.tw/",
+"ll": [
+25.0849,
+121.5244
+],
+"group": "Culture",
+"vibe": "local",
+"zh": "臺灣戲曲中心",
+"zhAddr": "臺北市士林區文林路751號",
+"maps": "https://www.google.com/maps/search/?api=1&query=Taiwan%20Traditional%20Theatre%20Center",
+"mapq": "臺北市士林區文林路751號",
+"tags": [
+"culture"
+],
+"for": [
+"dad"
+],
+"photos": [],
+"video": {
+"v": "-BDSuuS7Uv4",
+"s": 0,
+"t": "Beijing Opera in Taipei: A Backstage Look | TaiwanPlus News",
+"c": "TaiwanPlus News",
+"note": ""
+}
+},
+{
+"id": "sakamoto",
+"cat": "culture",
+"title": "Ryuichi Sakamoto sound installation",
+"why": "A sound installation by the late Ryuichi Sakamoto at the Taipei Fine Arts Museum, run in timed sessions. Quiet and calm, an hour well spent on a grey day.",
+"area": "Zhongshan",
+"time": "1 hr",
+"effort": 1,
+"rain": true,
+"cost": "Museum entry, check",
+"slot": "afternoon",
+"getting": "Taipei Fine Arts Museum, MRT Yuanshan, 5 min walk. Next to the Expo Park and Maji Square.",
+"hours": "Timed sessions on the hour, about 10am to 4pm. Later on Saturday.",
+"note": "TFAM is closed on Mondays. Title: 坂本龍一｜觀音・聽時.",
+"closed": [
+"28"
+],
+"link": "https://www.tfam.museum/",
+"ll": [
+25.0725,
+121.5247
+],
+"group": "Culture",
+"vibe": "local",
+"zh": "臺北市立美術館",
+"zhAddr": "臺北市中山區中山北路三段181號",
+"maps": "https://www.google.com/maps/search/?api=1&query=Taipei%20Fine%20Arts%20Museum",
+"mapq": "臺北市中山區中山北路三段181號",
+"tags": [
+"culture"
+],
+"for": [
+"ailish"
+],
+"photos": [],
+"video": {
+"v": "JeIWezsIM2Y",
+"s": 0,
+"t": "Ryuichi Sakamoto's World of Sound and Time Comes to Taipei｜TaiwanPlus News",
+"c": "TaiwanPlus News",
+"note": ""
+}
+},
+{
+"id": "baoan",
+"cat": "culture",
+"title": "Bao'an Temple and the Confucius Temple",
+"why": "Two of Taipei's most beautiful temples, side by side. Bao'an won a UNESCO conservation award for its restoration; the Confucius Temple next door is calm, wooden and almost empty.",
+"area": "Datong",
+"time": "1.5 hrs",
+"effort": 1,
+"rain": false,
+"cost": "Free",
+"slot": "morning",
+"getting": "MRT Red line to Yuanshan, 8 min walk.",
+"hours": "Bao'an 6:30am to 10pm. Confucius Temple 8:30am to 9pm, closed Mondays.",
+"note": "Quiet in the morning. Combine with Dadaocheng or the Sakamoto show.",
+"closed": [],
+"link": "https://www.baoan.org.tw/",
+"ll": [
+25.0732,
+121.5155
+],
+"group": "Culture",
+"vibe": "local",
+"zh": "大龍峒保安宮",
+"zhAddr": "臺北市大同區哈密街61號",
+"maps": "https://www.google.com/maps/search/?api=1&query=Dalongdong%20Baoan%20Temple",
+"mapq": "臺北市大同區哈密街61號",
+"tags": [
+"culture"
+],
+"for": [
+"mum"
+],
+"photos": [],
+"video": {
+"v": "B_m0a0gRiS4",
+"s": 0,
+"t": "A 220-Year-Old Temple｜Dalongdong Baoan Temple｜Taiwanese Traditional Architecture",
+"c": "Everyday Taiwan",
+"note": ""
+}
+},
+{
+"id": "xiahai",
+"cat": "culture",
+"title": "Xiahai City God Temple",
+"why": "Tiny temple on Dihua Street, home of the Old Man Under the Moon, the god of matchmaking. Locals come to pray for love. Ailish might want a word.",
+"area": "Datong",
+"time": "30 min",
+"effort": 1,
+"rain": true,
+"cost": "Free",
+"slot": "morning",
+"getting": "On Dihua Street. MRT Beimen or Daqiaotou.",
+"hours": "6:16am to 7:47pm (yes, really)",
+"note": "Free red thread and a sweet afterwards. Ask the volunteers, they'll show you the steps.",
+"closed": [],
+"link": "https://www.tpecitygod.org/",
+"ll": [
+25.0558,
+121.5101
+],
+"group": "Culture",
+"vibe": "local",
+"zh": "臺北霞海城隍廟",
+"zhAddr": "臺北市大同區迪化街一段61號",
+"maps": "https://www.google.com/maps/search/?api=1&query=Taipei%20Xiahai%20City%20God%20Temple",
+"mapq": "臺北市大同區迪化街一段61號",
+"tags": [
+"culture"
+],
+"for": [
+"ailish"
+],
+"photos": [],
+"video": {
+"v": "zePPqg1ZBfI",
+"s": 0,
+"t": "Taiwan's Cupid-like Deity Makes Over 6000 Matches a Year | Oh My God: Xia-Hai City God Temple",
+"c": "TaiwanPlus",
+"note": ""
+}
+},
+{
+"id": "pineapple-cake",
+"cat": "culture",
+"title": "Make your own pineapple cakes",
+"why": "Hands-on class at Kuo Yuan Ye, a bakery family going since 1867. Mix, fill, mould and bake ten pineapple cakes each, then tour their pastry museum. Best souvenir of the trip.",
+"area": "Shilin",
+"time": "2 hrs",
+"effort": 1,
+"rain": true,
+"cost": "About NT$400 each",
+"slot": "morning",
+"getting": "Kuo Yuan Ye Museum of Cake and Pastry, 546 Wenlin Rd, 4F. MRT Shilin exit 1, 5 to 10 min walk.",
+"hours": "Classes 10am and 2pm",
+"note": "Booking needed, ideally 2 to 3 weeks ahead. English classes available. Sources disagree on the weekly closed day (Sunday or Monday), so confirm when booking.",
+"closed": [],
+"link": "https://www.kuos.com/",
+"ll": [
+25.0927,
+121.5258
+],
+"group": "Culture",
+"vibe": "local",
+"zh": "郭元益糕餅博物館 士林館",
+"zhAddr": "臺北市士林區文林路546號4樓",
+"maps": "https://www.google.com/maps/search/?api=1&query=Kuo%20Yuan%20Ye%20Museum%20of%20Cake%20and%20Pastry%20Shilin",
+"mapq": "臺北市士林區文林路546號4樓",
+"tags": [
+"culture",
+"food"
+],
+"for": [
+"mum"
+],
+"photos": [],
+"video": {
+"v": "OrFaxsXpLB4",
+"s": 0,
+"t": "DIY Taiwanese Pineapple Cake-Making!! Kuo Yuan Ye (郭元益) Museum of Cake and Pastry | ShiLin, Taipei",
+"c": "TwinSpeak",
+"note": ""
+}
+},
+{
+"id": "spirited-away",
+"cat": "culture",
+"title": "Spirited Away stage play",
+"why": "The stage version of the Ghibli film at the National Theater. A long shot for tickets, but a big one if it comes off.",
+"area": "Zhongzheng",
+"time": "3 hrs",
+"effort": 1,
+"rain": true,
+"cost": "Check availability",
+"slot": "evening",
+"getting": "National Theater, Liberty Square. MRT CKS Memorial Hall.",
+"hours": "Thu 24 7:30pm, Fri 25 2:30pm, Sat 26 and Sun 27 2:30pm and 7:30pm",
+"note": "Very likely sold out. Resale only through official channels.",
+"closed": [
+"28"
+],
+"link": "https://npac-ntch.org/en/",
+"ll": [
+25.0371,
+121.5186
+],
+"group": "Culture",
+"vibe": "classic",
+"zh": "國家戲劇院",
+"zhAddr": "臺北市中正區中山南路21-1號",
+"maps": "https://www.google.com/maps/search/?api=1&query=National%20Theater%20Taipei",
+"mapq": "臺北市中正區中山南路21-1號",
+"tags": [
+"culture"
+],
+"for": [],
+"photos": [],
+"video": {
+"v": "kUYD24MrRMs",
+"s": 0,
+"t": "SPIRITED AWAY: Live On Stage | A new spirit enters the bathhouse",
+"c": "GKIDS Films",
+"note": "Trailer for the stage production"
+}
+},
+{
+"id": "xmas-concert",
+"cat": "christmas",
+"title": "Christmas Eve choir concert",
+"why": "The Formosa Singers' Christmas concert at the National Recital Hall. Carols in a proper hall on Christmas Eve.",
+"area": "Zhongzheng",
+"time": "2 hrs",
+"effort": 1,
+"rain": true,
+"cost": "Check the listing",
+"slot": "evening",
+"getting": "National Recital Hall, Liberty Square. MRT CKS Memorial Hall.",
+"hours": "Thu Dec 24, 7:30pm",
+"note": "Only works if they land early on the 24th.",
+"closed": [
+"25",
+"26",
+"27",
+"28"
+],
+"link": "https://npac-ntch.org/en/",
+"ll": [
+25.0379,
+121.5183
+],
+"group": "Christmas",
+"vibe": "local",
+"zh": "國家兩廳院演奏廳",
+"zhAddr": "臺北市中正區中山南路21-1號",
+"maps": "https://www.google.com/maps/search/?api=1&query=National%20Recital%20Hall%20Taipei",
+"mapq": "臺北市中正區中山南路21-1號",
+"tags": [
+"culture"
+],
+"for": [],
+"photos": [],
+"video": null
+}
+]
+}
