@@ -144,6 +144,7 @@ function renderHome() {
  $('#heroSub').textContent = ONTRIP ? 'Your plan for today is below. Tap a place for the taxi card and directions.'
   : left > 1 ? `${left} days to go. Tap the heart on what you want to do. It all lands in one family plan that Callum can see.`
    : TODAY > '2026-12-28' ? 'Thanks for coming. Your passports are full of stamps.' : 'Almost time. Pack something warm and a rain jacket.';
+ if (who && who !== 'callum' && !ONTRIP) { const picks = ((PD.forder || {})[who] || []).filter(id => byId[id]).slice(0, 3).map(id => byId[id].title.split(/[,(]/)[0].trim()); if (picks.length) $('#heroSub').textContent = `Callum's lined up ${picks.slice(0, -1).join(', ')} and ${picks[picks.length - 1]} for you. ${left > 1 ? left + ' days to go.' : ''}`.trim(); }
  // today panel
  let html = '';
  if (ONTRIP) {
@@ -349,6 +350,11 @@ function closeSheet() { if ($('#sheet').dataset.lock) return; $('#scrim').classL
 function videoBlock(v, title) {
  return `<div class="vid"><button type="button" data-yt="${esc(v.v)}|${v.s || 0}" aria-label="Play video of ${esc(title)}"><img src="https://i.ytimg.com/vi/${esc(v.v)}/hqdefault.jpg" alt=""><span class="big-play">${ICON.play}</span></button></div><p class="vid-cap">${v.note ? esc(v.note) + '. ' : ''}Video: ${esc(v.c)} on YouTube</p>`;
 }
+function km(a, b) { const R = 6371, r = x => x * Math.PI / 180, dLat = r(b[0] - a[0]), dLng = r(b[1] - a[1]); return 2 * R * Math.asin(Math.sqrt(Math.sin(dLat / 2) ** 2 + Math.cos(r(a[0])) * Math.cos(r(b[0])) * Math.sin(dLng / 2) ** 2)); }
+function nearby(i) {
+ if (!i.ll) return ''; const n = items.filter(x => x.id !== i.id && x.ll).map(x => [x, km(i.ll, x.ll)]).filter(([, d]) => d < 2.5).sort((a, b) => a[1] - b[1]).slice(0, 4);
+ return n.length ? `<h3 style="margin:20px 0 8px">Close by, to pair with it</h3><div class="clist">${n.map(([x, d]) => `<button class="wrow" type="button" data-open="${esc(x.id)}">${thumb(x) ? `<img src="${esc(thumb(x))}" alt="" loading="lazy">` : '<span></span>'}<div><b>${esc(x.title)}</b><small>${d < 1 ? Math.round(d * 1000 / 50) * 50 + ' m' : d.toFixed(1) + ' km'} away, ${esc(x.time)}</small></div><span></span></button>`).join('')}</div>` : '';
+}
 function detail(id) {
  const i = byId[id]; if (!i) return; const liked = me().likes.includes(id), w = where(me().plan, id), stamped = me().stamps[id];
  const rows = [['Where', i.area], ['How long', i.time], ['Walking', EFFORT[i.effort]], ['If it rains', i.rain ? 'Still a good choice' : 'Better on a dry day'], ['Cost', i.cost], ['Getting there', i.getting], ['Hours', i.hours]].filter(r => r[1]);
@@ -362,6 +368,7 @@ function detail(id) {
   <button class="btn stampit" type="button" data-stamp="${esc(id)}" aria-pressed="${!!stamped}">${ICON.stamp}${stamped ? 'Stamped' : 'Stamp it'}</button></div>
   <dl class="facts2">${rows.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
   <div class="sacts">${i.zh ? `<button class="btn" type="button" data-taxi="${esc(id)}">${ICON.taxi}Taxi card</button>` : ''}<a class="btn" href="${esc(i.maps)}" target="_blank" rel="noopener">${ICON.pin}Google Maps</a>${okUrl(i.link) ? `<a class="btn" href="${esc(i.link)}" target="_blank" rel="noopener">Official page</a>` : ''}</div>
+  ${nearby(i)}
   ${i.ll || i.mapq ? `<iframe class="gmap" loading="lazy" title="Map of ${esc(i.title)}" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=${encodeURIComponent(i.mapq || i.title)}${i.ll ? `&ll=${i.ll[0]},${i.ll[1]}` : ''}&z=15&output=embed"></iframe>` : ''}
  </div>`, id);
 }

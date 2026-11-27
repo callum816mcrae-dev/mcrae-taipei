@@ -1,5 +1,48 @@
 {
-"built": "2026-11-26T16:23Z",
+"forder": {
+"mum": [
+"taiwanese-shampoo",
+"tamsui",
+"taipeieye",
+"red-castle",
+"fishermans-wharf",
+"head-spa",
+"tea-house",
+"dihua",
+"baoan",
+"pineapple-cake",
+"longshan"
+],
+"dad": [
+"ctbc-dea",
+"tamsui",
+"peking-opera",
+"red-castle",
+"fishermans-wharf",
+"foot-massage",
+"beef-noodle",
+"taipei101",
+"raohe"
+],
+"ailish": [
+"babylon",
+"taiwanese-shampoo",
+"xiahai",
+"maji",
+"head-spa",
+"tamsui",
+"ximending",
+"sakamoto",
+"bubble-tea"
+],
+"callum": [
+"ctbc-dea",
+"babylon",
+"maji",
+"raohe"
+]
+},
+"built": "2026-11-27T02:03Z",
 "hero": {
 "v": "qzvhlTkaGjM",
 "s": 420,
@@ -12,7 +55,7 @@
 "id": "xinyi-xmas",
 "cat": "christmas",
 "title": "Xinyi Christmas lights",
-"why": "Fifteen department stores light up the skybridges between City Hall and Taipei 101. The big night out for Christmas.",
+"why": "Fifteen department stores light up the skybridges between City Hall and Taipei 101. Shin Kong Mitsukoshi's 20-metre champagne-gold tree does a falling-snow show every 15 minutes. The big night out for Christmas.",
 "area": "Xinyi",
 "time": "2 to 3 hrs",
 "effort": 1,
@@ -20,8 +63,8 @@
 "cost": "Free",
 "slot": "evening",
 "getting": "MRT Red line to Taipei 101/World Trade Center, or Blue line to City Hall. About 15 min from Da'an.",
-"hours": "Lights on from dusk, roughly 5pm to 11pm",
-"note": "2026 dates still listed as TBD on Taipei Travel. Last year ran to early January. Very busy on the 24th and 25th.",
+"hours": "Snow show every 15 min, 4:30pm to 10pm, till midnight on Dec 24 and 25",
+"note": "Shin Kong Mitsukoshi tree runs Nov 12 to Jan 3. The citywide store lights run Dec 4 to Jan 3. Very busy on the 24th and 25th.",
 "closed": [],
 "link": "https://www.travel.taipei/en/event-calendar/details/66776",
 "group": "Christmas",
@@ -134,7 +177,7 @@
 "id": "christmasland",
 "cat": "christmas",
 "title": "Christmasland, Banqiao",
-"why": "New Taipei's huge Christmas festival. Giant tree, laser show on City Hall, a tunnel of lights and Christmas markets.",
+"why": "New Taipei's huge Christmas festival around Banqiao station. This year's theme is Kanahei's cute animals: a giant hot-air balloon light, a projection show on City Hall, a 'snowing' tree, and a German Christmas market.",
 "area": "Banqiao",
 "time": "2 to 3 hrs",
 "effort": 1,
@@ -142,8 +185,8 @@
 "cost": "Free",
 "slot": "evening",
 "getting": "MRT Blue line straight to Banqiao, about 25 min. Exit 2.",
-"hours": "Markets 11am to 10pm. Light shows in the evening.",
-"note": "Runs Nov 13 to Dec 27. Closed by the 28th. Huge crowds on weekends.",
+"hours": "Lights 5:30pm to 11pm. Market and rides 11am to 10pm.",
+"note": "Runs Nov 13 to Sun Dec 27, so the 24th to 27th all work. Packed on weekends.",
 "closed": [
 "28"
 ],

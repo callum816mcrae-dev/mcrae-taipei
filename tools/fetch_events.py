@@ -32,13 +32,19 @@ for cat, label in CATS.items():
                 ll=[round(lat, 5), round(lng, 5)] if lat and lng else None, price=(s.get("price") or "").strip(),
                 url=r.get("webSales") or r.get("sourceWebPromote") or "", run_end=r.get("endDate", "")))
 
-if ok == 0:
-    print("feed unreachable, keeping old file"); sys.exit(0)
+if ok < len(CATS):
+    print(f"only {ok}/{len(CATS)} categories reachable, keeping old file"); sys.exit(0)
 seen, uniq = set(), []
 for e in sorted(events, key=lambda e: (e["start"], e["title"])):
     k = (e["uid"], e["start"])
     if k in seen: continue
     seen.add(k); uniq.append(e)
+try:
+    old = len(json.load(open(OUT))["events"])
+except Exception:
+    old = 0
+if old and len(uniq) < old * 0.6:
+    print(f"got {len(uniq)} events vs {old} before, looks like a partial feed, keeping old file"); sys.exit(0)
 os.makedirs(os.path.dirname(OUT), exist_ok=True)
 json.dump(dict(fetched=datetime.datetime.now(datetime.timezone.utc).strftime("%Y-%m-%dT%H:%MZ"), source="Ministry of Culture open data (cloud.culture.tw)",
                events=uniq), open(OUT, "w"), ensure_ascii=False, indent=0)

@@ -1,85 +1,373 @@
 {
  "titles": {
-  "坂本龍一｜觀音・聽時": ["Ryuichi Sakamoto sound installation", "Timed sessions on the hour. Calm, dark room, sound and light.", true],
-  "【府中15】紀錄片放映院《戰火浮生錄 數位修復版》": ["Documentary screening: restored war film", "", false],
-  "《璀璨星聲》2026聖誕流行演唱音樂會": ["Christmas pop concert", "Christmas Eve pop songs at the Nanhai Theater.", false],
-  "《神隱少女》舞台劇": ["Spirited Away, the stage play", "The Ghibli film on stage. Likely sold out.", true],
-  "《西門町一番地》2026年末歡樂場": ["Ximending year-end comedy show", "Local variety show in the Red House. In Mandarin.", false],
-  "【讀劇匯】音樂劇《反攻！反攻！下一位偉人請就位》": ["Musical play reading", "In Mandarin.", false],
-  "原創馬戲音樂劇《腳不落地的孩子》": ["Circus musical: The Kids Who Never Touch the Ground", "Acrobatics and live music. Works without Mandarin.", true],
-  "熱情之鍵-浪漫之弦 陳介涵與臺大校友交響樂團": ["NTU Alumni Symphony: romantic piano and strings", "", false],
-  "福爾摩沙合唱團2026系列音樂會之四《聖誕音樂會》": ["Formosa Singers Christmas concert", "Carols on Christmas Eve at the National Recital Hall.", true],
-  "排球少年!!動畫10週年紀念展 IMMERSIVE EXHIBITION": ["Haikyu!! anime immersive exhibition", "", false],
-  "膽大黨 Animation Works展": ["Dandadan anime exhibition", "", false],
-  "接觸未來": ["Film: Contact (1997)", "Taiwan Film and Audiovisual Institute.", false],
-  "音樂故事劇《陽光魔毯歷險記～一千零一個聖誕夜》": ["Kids' Christmas musical story", "", false],
-  "【府中15】紀錄片放映院《好奇寶貝方城市－法國新影像學院兒童動畫短片精選》Feat.高雄市電影館": ["Kids' French animated shorts", "", false],
-  "快樂腳": ["Film: Happy Feet", "", false],
-  "耶誕的火花": ["Christmas Day concert at Zhongshan Hall", "Christmas music in a 1936 heritage hall.", true],
-  "【府中15】紀錄片放映院《超人力霸王．起源》": ["Documentary: the origins of Ultraman", "", false],
-  "異星入境": ["Film: Arrival", "", false],
-  "PiaCon: TwoFold — SLSMusic × BoyViolin Duo Recital": ["PiaCon: piano and violin duo", "Pop and film music on piano and violin.", false],
-  "白雪的奇幻邀請函": ["Snow White family musical", "", false],
-  "第三類接觸": ["Film: Close Encounters of the Third Kind", "", false],
-  "臺師大表藝系X碩士班畢業製作《舞告青春》原創音樂劇": ["Student musical, NTNU performing arts", "At NTU's arts centre, near Callum's campus.", false],
-  "00：00特殊行動：盜走巴別塔": ["00:00 Special Operation: Stealing Babel (play)", "In Mandarin.", false],
-  "《Plaza Suite》好事多磨大飯店": ["Plaza Suite (Neil Simon comedy)", "In Mandarin.", false],
-  "【2026 TSO 室內沙龍】中聲紀事": ["Taipei Symphony chamber salon", "", false],
-  "國北教大131週年校慶音樂會": ["University anniversary concert, National Concert Hall", "", false],
-  "國立臺灣藝術大學日間部戲劇學系百拾参級班級展演《城堡裡的公主》": ["Student play: The Princess in the Castle", "", false],
-  "小事製作 2026《年度製作》": ["Small Things Production annual show (physical theatre)", "", false],
-  "達康.come演唱會《馬鹿と野郎》": ["Dacon.come concert", "Taiwanese pop-rock band at Zepp New Taipei.", false],
-  "文化觀光傳統表演藝術劇場-臺北戲棚": ["TaipeiEYE traditional show", "Opera, puppetry and acrobatics for visitors. 8pm.", true],
-  "【府中15】紀錄片放映院《嘰嘰王子：宇宙無敵》Feat.高雄市電影館": ["Kids' film screening", "", false],
-  "2026大觀國際表演藝術節－國樂跨界劇場【馬嵬坡上】": ["Chinese orchestra theatre: At Mawei Slope", "Traditional Chinese instruments and drama.", false],
-  "2026辜公亮文教基金會 精演好老戲《巴山秀才》、南派《龍鳳呈祥》": ["Peking opera double bill", "Classic comedy plus southern-style opera. 2:30pm.", true],
-  "何婕榕小提琴獨奏會Sincere": ["Violin recital", "", false],
-  "余余劇場2026年度製作《她說她要自己去買花》": ["She Said She'd Buy the Flowers Herself (theatre)", "", false],
-  "尋找聖誕星-兒童舞劇": ["Kids' Christmas dance show", "", false],
-  "巔峰重逢 柴一與貝九": ["Tchaikovsky Piano Concerto 1 and Beethoven 9", "Beethoven's Ninth at the National Concert Hall, Boxing Day afternoon.", true],
-  "心樂合唱團2026年度音樂會—《蛻變》": ["Choir concert: Metamorphosis", "", false],
-  "音樂劇《三個不結婚的女人》": ["Musical: Three Women Who Won't Marry", "In Mandarin.", false],
-  "國寶": ["Film: Kokuho", "", false],
-  "【府中15】紀錄片放映院《人生海海》": ["Documentary screening", "", false],
-  "殘菊物語": ["Film: The Story of the Last Chrysanthemums (Mizoguchi)", "", false],
-  "¡Danzando! 『現在，跳舞中！』": ["¡Danzando! dance music concert", "", false],
-  "【TCO】音緣－吳大江作品音樂會": ["Taipei Chinese Orchestra: music of Ng Tai-kong", "A full traditional Chinese orchestra in Zhongshan Hall.", true],
-  "廖培鈞2026鋼琴獨奏會—巴黎的夜宴": ["Piano recital: A Night in Paris", "", false],
-  "第五屆搞笑對抗賽-投打對決": ["Comedy showdown", "In Mandarin.", false],
-  "黃翊工作室＋《此生｜身音》雙舞作": ["Huang Yi Studio dance double bill", "Huang Yi is famous for dancing with robots. Visual, no Mandarin needed.", true],
-  "音樂的繪本動物樂團【聖誕音狐響叮噹】": ["Kids' Christmas animal band concert", "", false],
-  "【歐陽慧珍舞蹈團】40週年盛大公演-四十風華": ["Dance company 40th anniversary show", "", false],
-  "慾海奇花": ["Classic film screening", "", false],
-  "喵的奇幻漂流": ["Film: Flow (the cat film)", "", false],
-  "《浮光極舞》雅頌合奏團第47季定期音樂會": ["Ensemble concert", "", false],
-  "《蘇珊娜》── 弗洛依德歌劇中的孤獨、偏見與憐憫": ["Opera talk-concert: Susannah", "", false],
-  "十方樂集30週年特別企劃：系列音樂會&講座": ["Shi-Fang Music 30th anniversary concert", "", false],
-  "少年國樂魔法師XV — TCO少年國樂團音樂會": ["Taipei Youth Chinese Orchestra", "", false],
-  "徵婚啟事（數位修復版）": ["Film: Personals (restored)", "", false],
-  "蚵女": ["Film: Oyster Girl (1964, Taiwanese classic)", "", false],
-  "【府中15】紀錄片放映院《單身動物園》": ["Documentary screening", "", false],
-  "2026 鄭晟河x金永所 台灣巡迴演奏會": ["Sungha Jung and Youngso Kim guitar concert", "Fingerstyle guitar star from YouTube.", true],
-  "海浦春潮": ["Classic film screening", "", false],
-  "【爵士禾聲08】再見・再遇見｜黃彥斌《緣》專輯巡迴": ["Jazz night: Huang Yen-pin", "", false],
-  "合唱．音樂劇—金牌指揮徐惠君與台北愛樂少年及兒童合唱團音樂會": ["Taipei Philharmonic youth choir concert", "", false],
-  "男高音 王 典 首演30週年音樂會": ["Tenor Wang Dian 30th anniversary concert", "", false],
-  "WJSO新年音樂會": ["New Year concert", "", false],
-  "【2026 TSO 室內沙龍】交織的語言：歐洲室內樂的對話": ["Taipei Symphony chamber salon", "", false],
-  "狂美《宮崎駿動畫配樂II》交響音樂會-2026暖心巡演": ["Hayao Miyazaki film music concert", "Monday night. They fly out that day.", false]
+  "坂本龍一｜觀音・聽時": [
+   "Ryuichi Sakamoto sound installation",
+   "Timed sessions on the hour. Calm, dark room, sound and light.",
+   true
+  ],
+  "【府中15】紀錄片放映院《戰火浮生錄 數位修復版》": [
+   "Documentary screening: restored war film",
+   "",
+   false
+  ],
+  "《璀璨星聲》2026聖誕流行演唱音樂會": [
+   "Christmas pop concert",
+   "Christmas Eve pop songs at the Nanhai Theater.",
+   false
+  ],
+  "《神隱少女》舞台劇": [
+   "Spirited Away, the stage play",
+   "The Ghibli film on stage. Likely sold out.",
+   true
+  ],
+  "《西門町一番地》2026年末歡樂場": [
+   "Ximending year-end comedy show",
+   "Local variety show in the Red House. In Mandarin.",
+   false
+  ],
+  "【讀劇匯】音樂劇《反攻！反攻！下一位偉人請就位》": [
+   "Musical play reading",
+   "In Mandarin.",
+   false
+  ],
+  "原創馬戲音樂劇《腳不落地的孩子》": [
+   "Circus musical: The Kids Who Never Touch the Ground",
+   "Acrobatics and live music. Works without Mandarin.",
+   true
+  ],
+  "熱情之鍵-浪漫之弦 陳介涵與臺大校友交響樂團": [
+   "NTU Alumni Symphony: romantic piano and strings",
+   "",
+   false
+  ],
+  "福爾摩沙合唱團2026系列音樂會之四《聖誕音樂會》": [
+   "Formosa Singers Christmas concert",
+   "Carols on Christmas Eve at the National Recital Hall.",
+   true
+  ],
+  "排球少年!!動畫10週年紀念展 IMMERSIVE EXHIBITION": [
+   "Haikyu!! anime immersive exhibition",
+   "",
+   false
+  ],
+  "膽大黨 Animation Works展": [
+   "Dandadan anime exhibition",
+   "",
+   false
+  ],
+  "接觸未來": [
+   "Film: Contact (1997)",
+   "Taiwan Film and Audiovisual Institute.",
+   false
+  ],
+  "音樂故事劇《陽光魔毯歷險記～一千零一個聖誕夜》": [
+   "Kids' Christmas musical story",
+   "",
+   false
+  ],
+  "【府中15】紀錄片放映院《好奇寶貝方城市－法國新影像學院兒童動畫短片精選》Feat.高雄市電影館": [
+   "Kids' French animated shorts",
+   "",
+   false
+  ],
+  "快樂腳": [
+   "Film: Happy Feet",
+   "",
+   false
+  ],
+  "耶誕的火花": [
+   "Christmas Day concert at Zhongshan Hall",
+   "Christmas music in a 1936 heritage hall.",
+   true
+  ],
+  "【府中15】紀錄片放映院《超人力霸王．起源》": [
+   "Documentary: the origins of Ultraman",
+   "",
+   false
+  ],
+  "異星入境": [
+   "Film: Arrival",
+   "",
+   false
+  ],
+  "PiaCon: TwoFold — SLSMusic × BoyViolin Duo Recital": [
+   "PiaCon: piano and violin duo",
+   "Pop and film music on piano and violin.",
+   false
+  ],
+  "白雪的奇幻邀請函": [
+   "Snow White family musical",
+   "",
+   false
+  ],
+  "第三類接觸": [
+   "Film: Close Encounters of the Third Kind",
+   "",
+   false
+  ],
+  "臺師大表藝系X碩士班畢業製作《舞告青春》原創音樂劇": [
+   "Student musical, NTNU performing arts",
+   "At NTU's arts centre, near Callum's campus.",
+   false
+  ],
+  "00：00特殊行動：盜走巴別塔": [
+   "00:00 Special Operation: Stealing Babel (play)",
+   "In Mandarin.",
+   false
+  ],
+  "《Plaza Suite》好事多磨大飯店": [
+   "Plaza Suite (Neil Simon comedy)",
+   "In Mandarin.",
+   false
+  ],
+  "【2026 TSO 室內沙龍】中聲紀事": [
+   "Taipei Symphony chamber salon",
+   "",
+   false
+  ],
+  "國北教大131週年校慶音樂會": [
+   "University anniversary concert, National Concert Hall",
+   "",
+   false
+  ],
+  "國立臺灣藝術大學日間部戲劇學系百拾参級班級展演《城堡裡的公主》": [
+   "Student play: The Princess in the Castle",
+   "",
+   false
+  ],
+  "小事製作 2026《年度製作》": [
+   "Small Things Production annual show (physical theatre)",
+   "",
+   false
+  ],
+  "達康.come演唱會《馬鹿と野郎》": [
+   "Dacon.come concert",
+   "Taiwanese pop-rock band at Zepp New Taipei.",
+   false
+  ],
+  "文化觀光傳統表演藝術劇場-臺北戲棚": [
+   "TaipeiEYE traditional show",
+   "Opera, puppetry and acrobatics for visitors. 8pm.",
+   true
+  ],
+  "【府中15】紀錄片放映院《嘰嘰王子：宇宙無敵》Feat.高雄市電影館": [
+   "Kids' film screening",
+   "",
+   false
+  ],
+  "2026大觀國際表演藝術節－國樂跨界劇場【馬嵬坡上】": [
+   "Chinese orchestra theatre: At Mawei Slope",
+   "Traditional Chinese instruments and drama.",
+   false
+  ],
+  "2026辜公亮文教基金會 精演好老戲《巴山秀才》、南派《龍鳳呈祥》": [
+   "Peking opera double bill",
+   "Classic comedy plus southern-style opera. 2:30pm.",
+   true
+  ],
+  "何婕榕小提琴獨奏會Sincere": [
+   "Violin recital",
+   "",
+   false
+  ],
+  "余余劇場2026年度製作《她說她要自己去買花》": [
+   "She Said She'd Buy the Flowers Herself (theatre)",
+   "",
+   false
+  ],
+  "尋找聖誕星-兒童舞劇": [
+   "Kids' Christmas dance show",
+   "",
+   false
+  ],
+  "巔峰重逢 柴一與貝九": [
+   "Tchaikovsky Piano Concerto 1 and Beethoven 9",
+   "Beethoven's Ninth at the National Concert Hall, Boxing Day afternoon.",
+   true
+  ],
+  "心樂合唱團2026年度音樂會—《蛻變》": [
+   "Choir concert: Metamorphosis",
+   "",
+   false
+  ],
+  "音樂劇《三個不結婚的女人》": [
+   "Musical: Three Women Who Won't Marry",
+   "In Mandarin.",
+   false
+  ],
+  "國寶": [
+   "Film: Kokuho",
+   "",
+   false
+  ],
+  "【府中15】紀錄片放映院《人生海海》": [
+   "Documentary screening",
+   "",
+   false
+  ],
+  "殘菊物語": [
+   "Film: The Story of the Last Chrysanthemums (Mizoguchi)",
+   "",
+   false
+  ],
+  "¡Danzando! 『現在，跳舞中！』": [
+   "¡Danzando! dance music concert",
+   "",
+   false
+  ],
+  "【TCO】音緣－吳大江作品音樂會": [
+   "Taipei Chinese Orchestra: music of Ng Tai-kong",
+   "A full traditional Chinese orchestra in Zhongshan Hall.",
+   true
+  ],
+  "廖培鈞2026鋼琴獨奏會—巴黎的夜宴": [
+   "Piano recital: A Night in Paris",
+   "",
+   false
+  ],
+  "第五屆搞笑對抗賽-投打對決": [
+   "Comedy showdown",
+   "In Mandarin.",
+   false
+  ],
+  "黃翊工作室＋《此生｜身音》雙舞作": [
+   "Huang Yi Studio dance double bill",
+   "Huang Yi is famous for dancing with robots. Visual, no Mandarin needed.",
+   true
+  ],
+  "音樂的繪本動物樂團【聖誕音狐響叮噹】": [
+   "Kids' Christmas animal band concert",
+   "",
+   false
+  ],
+  "【歐陽慧珍舞蹈團】40週年盛大公演-四十風華": [
+   "Dance company 40th anniversary show",
+   "",
+   false
+  ],
+  "慾海奇花": [
+   "Classic film screening",
+   "",
+   false
+  ],
+  "喵的奇幻漂流": [
+   "Film: Flow (the cat film)",
+   "",
+   false
+  ],
+  "《浮光極舞》雅頌合奏團第47季定期音樂會": [
+   "Ensemble concert",
+   "",
+   false
+  ],
+  "《蘇珊娜》── 弗洛依德歌劇中的孤獨、偏見與憐憫": [
+   "Opera talk-concert: Susannah",
+   "",
+   false
+  ],
+  "十方樂集30週年特別企劃：系列音樂會&講座": [
+   "Shi-Fang Music 30th anniversary concert",
+   "",
+   false
+  ],
+  "少年國樂魔法師XV — TCO少年國樂團音樂會": [
+   "Taipei Youth Chinese Orchestra",
+   "",
+   false
+  ],
+  "徵婚啟事（數位修復版）": [
+   "Film: Personals (restored)",
+   "",
+   false
+  ],
+  "蚵女": [
+   "Film: Oyster Girl (1964, Taiwanese classic)",
+   "",
+   false
+  ],
+  "【府中15】紀錄片放映院《單身動物園》": [
+   "Documentary screening",
+   "",
+   false
+  ],
+  "2026 鄭晟河x金永所 台灣巡迴演奏會": [
+   "Sungha Jung and Youngso Kim guitar concert",
+   "Fingerstyle guitar star from YouTube.",
+   true
+  ],
+  "海浦春潮": [
+   "Classic film screening",
+   "",
+   false
+  ],
+  "【爵士禾聲08】再見・再遇見｜黃彥斌《緣》專輯巡迴": [
+   "Jazz night: Huang Yen-pin",
+   "",
+   false
+  ],
+  "合唱．音樂劇—金牌指揮徐惠君與台北愛樂少年及兒童合唱團音樂會": [
+   "Taipei Philharmonic youth choir concert",
+   "",
+   false
+  ],
+  "男高音 王 典 首演30週年音樂會": [
+   "Tenor Wang Dian 30th anniversary concert",
+   "",
+   false
+  ],
+  "WJSO新年音樂會": [
+   "New Year concert",
+   "",
+   false
+  ],
+  "【2026 TSO 室內沙龍】交織的語言：歐洲室內樂的對話": [
+   "Taipei Symphony chamber salon",
+   "",
+   false
+  ],
+  "狂美《宮崎駿動畫配樂II》交響音樂會-2026暖心巡演": [
+   "Hayao Miyazaki film music concert",
+   "Monday night. They fly out that day.",
+   false
+  ]
  },
  "venues": {
-  "臺北市立美術館": "Taipei Fine Arts Museum", "府中15": "Fuzhong 15, Banqiao", "國立臺灣藝術教育館南海劇場": "Nanhai Theater",
-  "國家戲劇院": "National Theater", "西門紅樓二樓劇場": "Red House Theater, Ximending", "PLAY HUB 玩・劇 創意基地": "Play Hub",
-  "臺北表演藝術中心 藍盒子": "Taipei Performing Arts Center, Blue Box", "臺北市中山堂中正廳": "Zhongshan Hall",
-  "國家兩廳院演奏廳": "National Recital Hall", "松山文創園區多功能展演廳": "Songshan Cultural Park", "華山1914文創園區 東2A、東2B館": "Huashan 1914",
-  "國家電影及視聽文化中心-大影格": "Taiwan Film and Audiovisual Institute", "國家電影及視聽文化中心-小影格": "Taiwan Film and Audiovisual Institute",
-  "誠品表演廳": "Eslite Performance Hall", "功學社音樂廳": "KHS Concert Hall", "水源劇場": "Shuiyuan Theater",
-  "臺灣大學藝文中心遊心劇場": "NTU Arts Center", "臺北市客家音樂戲劇中心二樓劇場": "Hakka Music and Drama Center",
-  "國家音樂廳": "National Concert Hall", "國立臺灣藝術大學實驗劇場（八角廳）": "NTUA Experimental Theater", "萬座曉劇場": "Wanzuoxiao Theater",
-  "Zepp New Taipei": "Zepp New Taipei", "台泥大樓士敏廳": "Taiwan Cement Hall", "臺藝表演廳": "NTUA Performance Hall",
-  "臺灣戲曲中心大表演廳": "Taiwan Traditional Theatre Center", "臺灣戲曲中心小表演廳": "Taiwan Traditional Theatre Center (small hall)",
-  "樹林藝文中心演藝廳": "Shulin Arts Center", "新北市藝文中心演藝廳": "New Taipei Arts Center", "臺北市藝文推廣處城市舞台": "Metropolitan Hall",
-  "Legacy TERA": "Legacy TERA", "新北市三重區綜合體育館二樓演藝廳": "Sanchong Sports Center hall", "十方樂集音樂劇場": "Shi-Fang Music Theater",
-  "福華國際文教會館卓越堂": "Howard International House", "禾禾文化空間": "Hoho Cultural Space", "臺北表演藝術中心 大劇院": "Taipei Performing Arts Center, Grand Theater"
+  "臺北市立美術館": "Taipei Fine Arts Museum",
+  "府中15": "Fuzhong 15, Banqiao",
+  "國立臺灣藝術教育館南海劇場": "Nanhai Theater",
+  "國家戲劇院": "National Theater",
+  "西門紅樓二樓劇場": "Red House Theater, Ximending",
+  "PLAY HUB 玩・劇 創意基地": "Play Hub",
+  "臺北表演藝術中心 藍盒子": "Taipei Performing Arts Center, Blue Box",
+  "臺北市中山堂中正廳": "Zhongshan Hall",
+  "國家兩廳院演奏廳": "National Recital Hall",
+  "松山文創園區多功能展演廳": "Songshan Cultural Park",
+  "華山1914文創園區 東2A、東2B館": "Huashan 1914",
+  "國家電影及視聽文化中心-大影格": "Taiwan Film and Audiovisual Institute",
+  "國家電影及視聽文化中心-小影格": "Taiwan Film and Audiovisual Institute",
+  "誠品表演廳": "Eslite Performance Hall",
+  "功學社音樂廳": "KHS Concert Hall",
+  "水源劇場": "Shuiyuan Theater",
+  "臺灣大學藝文中心遊心劇場": "NTU Arts Center",
+  "臺北市客家音樂戲劇中心二樓劇場": "Hakka Music and Drama Center",
+  "國家音樂廳": "National Concert Hall",
+  "國立臺灣藝術大學實驗劇場（八角廳）": "NTUA Experimental Theater",
+  "萬座曉劇場": "Wanzuoxiao Theater",
+  "Zepp New Taipei": "Zepp New Taipei",
+  "台泥大樓士敏廳": "Taiwan Cement Hall",
+  "臺藝表演廳": "NTUA Performance Hall",
+  "臺灣戲曲中心大表演廳": "Taiwan Traditional Theatre Center",
+  "臺灣戲曲中心小表演廳": "Taiwan Traditional Theatre Center (small hall)",
+  "樹林藝文中心演藝廳": "Shulin Arts Center",
+  "新北市藝文中心演藝廳": "New Taipei Arts Center",
+  "臺北市藝文推廣處城市舞台": "Metropolitan Hall",
+  "Legacy TERA": "Legacy TERA",
+  "新北市三重區綜合體育館二樓演藝廳": "Sanchong Sports Center hall",
+  "十方樂集音樂劇場": "Shi-Fang Music Theater",
+  "福華國際文教會館卓越堂": "Howard International House",
+  "禾禾文化空間": "Hoho Cultural Space",
+  "臺北表演藝術中心 大劇院": "Taipei Performing Arts Center, Grand Theater",
+  "PLAYground 南村劇場．青鳥．有.設計": "PLAYground Nancun Theater",
+  "國家兩廳院實驗劇場": "National Theater Experimental Theater"
  }
 }
