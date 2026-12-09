@@ -329,6 +329,61 @@
    "Hayao Miyazaki film music concert",
    "Monday night. They fly out that day.",
    false
+  ],
+  "2027北藝生活｜《來吧！股東》年度餐敘": [
+   "Taipei Performing Arts Center members' lunch",
+   "",
+   false
+  ],
+  "PINA": [
+   "Film: Pina (Wim Wenders)",
+   "Dance documentary in 3D at SPOT, the arthouse cinema in an old US consulate.",
+   false
+  ],
+  "Wow! SING! 2026 華新聖誕音樂會": [
+   "Wow! SING! Christmas Eve concert",
+   "Christmas songs in Banqiao.",
+   false
+  ],
+  "《旋舞之詩》  安聲交響樂團": [
+   "An Sheng Symphony Orchestra concert",
+   "",
+   false
+  ],
+  "世紀新聲I": [
+   "New Voices of the Century (concert)",
+   "",
+   false
+  ],
+  "二十支煙": [
+   "Film screening (SPOT Taipei)",
+   "",
+   false
+  ],
+  "夢幻舞神": [
+   "Film screening (SPOT Taipei)",
+   "",
+   false
+  ],
+  "東尼瀧谷：4K數位修復版": [
+   "Film: Tony Takitani (4K restoration)",
+   "",
+   false
+  ],
+  "生為藍調": [
+   "Film: Born to Be Blue",
+   "",
+   false
+  ],
+  "碧娜．之後": [
+   "Film: after Pina Bausch (documentary)",
+   "",
+   false
+  ],
+  "遲到的藍調": [
+   "Film screening (SPOT Taipei)",
+   "",
+   false
   ]
  },
  "venues": {
@@ -368,6 +423,9 @@
   "禾禾文化空間": "Hoho Cultural Space",
   "臺北表演藝術中心 大劇院": "Taipei Performing Arts Center, Grand Theater",
   "PLAYground 南村劇場．青鳥．有.設計": "PLAYground Nancun Theater",
-  "國家兩廳院實驗劇場": "National Theater Experimental Theater"
+  "國家兩廳院實驗劇場": "National Theater Experimental Theater",
+  "光點台北電影院": "SPOT Taipei cinema (old US consulate)",
+  "東吳大學松怡廳": "Soochow University Song-Yi Hall",
+  "臺北表演藝術中心 11樓排練場1": "Taipei Performing Arts Center"
  }
 }

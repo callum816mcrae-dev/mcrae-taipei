@@ -42,7 +42,7 @@
 "raohe"
 ]
 },
-"built": "2026-11-27T02:03Z",
+"built": "2026-12-09T02:01Z",
 "hero": {
 "v": "qzvhlTkaGjM",
 "s": 420,
@@ -249,6 +249,7 @@
 "note": "Book by early December. Deposits are common. Example: Smith & Wollensky lists a NT$5,980 Christmas set with a 2 hour limit.",
 "closed": [],
 "link": "https://www.opentable.com/region/taipei-restaurants",
+"book": "Book a table now. Christmas night on a Friday fills up fast, hotel buffets first.",
 "group": "Food",
 "ll": [
 25.0353,
@@ -347,6 +348,7 @@
 "note": "Book a time slot online for the 24th to 27th. Skip it if it's cloudy, you just see fog. Ticket desk moved to the office tower 1F from July 2026.",
 "closed": [],
 "link": "https://www.taipei-101.com.tw/en/observatory",
+"book": "Buy timed tickets online (Klook or the 101 site) for a set day. The ticket counter has moved to 1F of the office tower.",
 "group": "Culture",
 "ll": [
 25.03384,
@@ -1774,6 +1776,7 @@
 "note": "Book ahead for the 25th to 27th. The cheap public outdoor pool was being rebuilt; reopening due late July 2026, not yet confirmed.",
 "closed": [],
 "link": "https://www.travel.taipei/en/attraction/beitou",
+"book": "Private rooms are booked by the slot, usually 60 to 90 minutes. Book a few days ahead for a weekend.",
 "group": "Pamper",
 "ll": [
 25.13696,
@@ -2367,6 +2370,7 @@
 "note": "Book on Klook or KKday a week ahead for holiday dates. Easiest way to do day trips with parents.",
 "closed": [],
 "link": "https://www.klook.com/en-CA/city/19-taipei-things-to-do/",
+"book": "Book a driver for the day a week or more ahead.",
 "group": "Day trip",
 "ll": [
 25.10862,
@@ -2683,6 +2687,7 @@
 "note": "Book a window table for about 30 min before sunset (around 5:15pm in late December). The steps are steep and slippery when wet.",
 "closed": [],
 "link": "https://newtaipei.travel/en/attractions/detail/111606",
+"book": "Ring for a window table for sunset, about 5:15pm.",
 "group": "Food",
 "ll": [
 25.17139,
@@ -2809,6 +2814,7 @@
 25.0275,
 121.5491
 ],
+"book": "Tickets on FamiTicket. On sale until 11am on game day.",
 "group": "Sport",
 "vibe": "local",
 "zh": "臺北和平籃球館",
@@ -2864,6 +2870,7 @@
 25.0423,
 121.5083
 ],
+"book": "Book a time slot on KKday.",
 "group": "Pamper",
 "vibe": "local",
 "zh": "魔力美學 西門店",
@@ -2909,6 +2916,7 @@
 "note": "Book on Klook a few days ahead. Christmas week fills up.",
 "closed": [],
 "link": "https://www.klook.com/activity/130420-hama-hair-spa-hair-wash-hot-stone-massage/",
+"book": "Book on Klook a few days ahead.",
 "group": "Pamper",
 "vibe": "local",
 "zh": "Hama Hair Spa 頭皮按摩",
@@ -3007,6 +3015,7 @@
 25.0597,
 121.5221
 ],
+"book": "Book on taipeieye.com, or pay at the door and arrive early.",
 "group": "Culture",
 "vibe": "classic",
 "zh": "臺北戲棚 台泥大樓",
@@ -3065,6 +3074,7 @@
 25.0849,
 121.5244
 ],
+"book": "Tickets through the Taiwan Traditional Theatre Center.",
 "group": "Culture",
 "vibe": "local",
 "zh": "臺灣戲曲中心",
@@ -3264,6 +3274,7 @@
 25.0927,
 121.5258
 ],
+"book": "Book now. Classes need 2 to 3 weeks' notice.",
 "group": "Culture",
 "vibe": "local",
 "zh": "郭元益糕餅博物館 士林館",
@@ -3321,6 +3332,7 @@
 25.0371,
 121.5186
 ],
+"book": "Probably sold out. Check official resale only.",
 "group": "Culture",
 "vibe": "classic",
 "zh": "國家戲劇院",
@@ -3378,6 +3390,7 @@
 25.0379,
 121.5183
 ],
+"book": "Tickets through the National Theater and Concert Hall site.",
 "group": "Christmas",
 "vibe": "local",
 "zh": "國家兩廳院演奏廳",

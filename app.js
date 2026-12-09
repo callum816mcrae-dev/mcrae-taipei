@@ -113,7 +113,7 @@ function fanLine(id) { const f = fans(id); return f.length ? `<div class="fans">
 function card(i, reason) {
  const liked = me().likes.includes(i.id), img = thumb(i);
  return `<article class="pc" data-id="${esc(i.id)}"><button class="media" type="button" data-open="${esc(i.id)}" aria-label="Open ${esc(i.title)}">${img ? `<img src="${esc(img)}" alt="" loading="lazy">` : ''}${i.video ? `<span class="play">${ICON.play}Video</span>` : ''}${reason ? `<span class="vibe">${esc(reason)}</span>` : ''}${stampLayer(i.id)}</button>
- <div class="body"><h3>${esc(i.title)}</h3>${i.zh ? `<div class="zh" lang="zh-Hant">${esc(i.zh.split(/\s+/)[0])}</div>` : ''}<p>${esc(i.why)}</p><div class="meta"><span>${esc(i.area)}</span><span>${esc(i.time)}</span><span>${i.vibe === 'local' ? 'Local favourite' : 'Classic sight'}</span></div>${fanLine(i.id)}
+ <div class="body"><h3>${esc(i.title)}</h3>${i.zh ? `<div class="zh" lang="zh-Hant">${esc(i.zh.split(/\s+/)[0])}</div>` : ''}<p>${esc(i.why)}</p><div class="meta"><span>${esc(i.area)}</span><span>${esc(i.time)}</span><span>${i.vibe === 'local' ? 'Local favourite' : 'Classic sight'}</span>${i.book ? '<span class="bookchip">Book ahead</span>' : ''}</div>${fanLine(i.id)}
  <div class="acts"><button class="btn want" type="button" data-like="${esc(i.id)}" aria-pressed="${liked}" aria-label="${liked ? 'Remove from my wants' : 'I want to do this'}">${ICON.heart}${liked ? 'Want' : 'Want'}</button><button class="btn pri" type="button" data-pick="${esc(i.id)}">Add to a day</button></div></div></article>`;
 }
 let tt = 0;
@@ -234,6 +234,29 @@ function drawDayMap() {
  dMap.loaded() ? go() : dMap.once('load', go);
 }
 
+/* ---------- day checks (plain-language warnings) ---------- */
+function hrs(i) { const t = (i.time || '').toLowerCase(); if (/full day/.test(t)) return 8; if (/half day/.test(t)) return 4; const n = (t.match(/[\d.]+/g) || []).map(Number); if (!n.length) return 1.5; const v = n.length > 1 ? (n[0] + n[1]) / 2 : n[0]; return /min/.test(t) && !/hr/.test(t) ? v / 60 : v; }
+const CAP = { am: 3.5, pm: 4, eve: 3.5 };
+function checks(d, pl) {
+ const out = [], { f } = fixed(d), day_ = pl[d], all = SLOTS.flatMap(([k]) => day_[k].map(id => [k, byId[id]]));
+ for (const [k, nm] of SLOTS) {
+  const its = day_[k].map(id => byId[id]); if (!its.length) continue; let tot = its.reduce((a, i) => a + hrs(i), 0) + (f[k].length ? 1.5 : 0);
+  if (d === '24' && f[k].some(e => e.t === 'Land in Taipei')) { const big = its.filter(i => hrs(i) >= 2); if (big.length) out.push(`You land in the ${nm.toLowerCase()} and it's about 90 minutes to the hotel. ${big.map(i => i.title).join(', ')} won't fit after that. Try another day.`); continue; }
+  if (tot > CAP[k] + .5) out.push(`The ${nm.toLowerCase()} has about ${Math.round(tot)} hours of things in it${f[k].length ? ' on top of ' + f[k][0].t.toLowerCase() : ''}. Move one to another time.`);
+  for (let a = 0; a < its.length - 1; a++) { const x = its[a], y = its[a + 1]; if (x.ll && y.ll && km(x.ll, y.ll) > 12) out.push(`${x.title} and ${y.title} are about ${Math.round(km(x.ll, y.ll))} km apart. That's a lot for one ${nm.toLowerCase()}.`); }
+ }
+ if (d === '24' && settings.arrTime === '' && all.some(([k]) => k !== 'eve')) out.push('Landing time is still unknown, so anything before the evening might not happen.');
+ if (d === '26') { if (all.length > 3 || all.some(([, i]) => i.cat === 'daytrip')) out.push("Fight day. Keep it to a couple of easy things near the hotel so nobody's worn out for the fight."); }
+ if (d === '25' && day_.eve.length && f.eve.length) out.push('Christmas dinner is in the evening too. Leave room for it.');
+ if ((d === '24' || d === '25') && day_.eve.includes('xinyi-xmas')) out.push('Xinyi on Christmas Eve and Christmas night is packed. Go before 6pm or after 9pm.');
+ const bk = all.filter(([, i]) => i.book).map(([, i]) => i.title); if (bk.length) out.push('Needs booking: ' + bk.join(', ') + '. See Help, Book now.');
+ return out;
+}
+function wantedNotPlanned() {
+ const inFam = new Set(DAYIDS.flatMap(d => SLOTS.flatMap(([k]) => family[d][k])));
+ return items.map(i => [i, fans(i.id)]).filter(([i, f]) => f.length >= 2 && !inFam.has(i.id)).sort((a, b) => b[1].length - a[1].length).slice(0, 4);
+}
+
 /* ---------- days ---------- */
 function row(id, d, k, n, editable, blocked) {
  const i = byId[id], warn = blocked ? 'No time for this now. Move it.' : closedOn(i, d) ? 'Closed this day' : '';
@@ -247,6 +270,7 @@ function renderDays() {
  const x = dayOf(day), { f, blk } = fixed(day); let n = 0;
  $('#dayWeather').innerHTML = wxLine(day);
  $('#dayBody').innerHTML = `<div class="dhead"><h2>${x.wd} ${day}</h2><span class="tag">${x.tag}</span></div>` + (planView === 'family' ? `<p class="lede">Everyone can change this one. It's what the four of you are actually doing.</p>` : '') +
+  (() => { const c = checks(day, pl); const w = planView === 'family' ? wantedNotPlanned() : []; return (c.length ? `<div class="dchecks"><b>Worth a look</b><ul>${c.map(x => `<li>${esc(x)}</li>`).join('')}</ul></div>` : '') + (w.length ? `<div class="dchecks nudge"><b>Wanted, but not in the plan yet</b><ul>${w.map(([i, f]) => `<li><button class="link" type="button" data-pick="${esc(i.id)}">${esc(i.title)}</button>, wanted by ${f.map(p => p.name).join(', ')}</li>`).join('')}</ul></div>` : ''); })() +
   SLOTS.map(([k, nm, tm]) => `<div class="slot" data-drop="${day}|${k}"><h4>${nm}<small>from ${tm}</small></h4>` + f[k].map(e => `<div class="fx">${ICON.lock}<div><b>${esc(e.t)}</b><small>${esc(e.s)}</small></div></div>`).join('') +
    (blk[k] ? `<p class="blk">${blk[k]}</p>` : '') + pl[day][k].map(id => row(id, day, k, ++n, editable, !!blk[k])).join('') +
    (!blk[k] ? `<button class="add" type="button" data-addto="${day}:${k}">+ Add to ${nm.toLowerCase()}</button>` : '') + `</div>`).join('');
@@ -324,7 +348,12 @@ const PHRASES = [['Thank you', '謝謝', 'xiè xie'], ['Hello', '你好', 'nǐ h
  ['The bill, please', '買單', 'mǎi dān'], ['Can I pay by card?', '可以刷卡嗎？', 'kě yǐ shuā kǎ ma'], ['Softer, please (massage)', '輕一點', 'qīng yì diǎn'],
  ["I don't speak Chinese", '我不會說中文', 'wǒ bú huì shuō zhōng wén'], ['Merry Christmas', '聖誕快樂', 'shèng dàn kuài lè'], ['Delicious!', '好吃！', 'hǎo chī'], ['Help!', '救命！', 'jiù mìng']];
 function speak(t) { try { const u = new SpeechSynthesisUtterance(t); u.lang = 'zh-TW'; u.rate = .8; const v = speechSynthesis.getVoices().find(v => /zh[-_]TW/i.test(v.lang)) || speechSynthesis.getVoices().find(v => /^zh/i.test(v.lang)); if (v) u.voice = v; speechSynthesis.cancel(); speechSynthesis.speak(u); } catch (e) { toast("This phone can't speak it. Show the card instead."); } }
-function renderHelp() {
+function renderBook() {
+ const wanted = new Set([...DAYIDS.flatMap(d => SLOTS.flatMap(([k]) => family[d][k])), ...PEOPLE.flatMap(p => [...profiles[p.id].likes, ...DAYIDS.flatMap(d => SLOTS.flatMap(([k]) => profiles[p.id].plan[d][k]))])]);
+ const list = items.filter(i => i.book).sort((a, b) => ((b.id === 'xmas-dinner-western') * 2 + wanted.has(b.id)) - ((a.id === 'xmas-dinner-western') * 2 + wanted.has(a.id)));
+ $('#bookList').innerHTML = list.map(i => { const w = where(family, i.id)[0]; const f = fans(i.id); return `<button class="wrow" type="button" data-open="${esc(i.id)}">${thumb(i) ? `<img src="${esc(thumb(i))}" alt="" loading="lazy">` : '<span></span>'}<div><b>${esc(i.title)}</b><small>${w ? 'In the family plan, ' + dayOf(w[0]).sh + ' ' + w[0] + '. ' : f.length ? 'Wanted by ' + f.map(p => p.name).join(', ') + '. ' : ''}${esc(i.book)}</small></div><span></span></button>`; }).join('');
+}
+function renderHelp() { renderBook();
  $('#taxiPick').innerHTML = '<option value="">Choose a place</option>' + [...ALL].filter(i => i.zh).sort((a, b) => a.title.localeCompare(b.title)).map(i => `<option value="${esc(i.id)}">${esc(i.title)}</option>`).join('') + (settings.hotel ? '<option value="_hotel">Our hotel</option>' : '');
  $('#phrases').innerHTML = PHRASES.map(([en, zh, py], k) => `<div class="phr" data-phrase="${k}" role="button" tabindex="0"><b>${esc(en)}</b><span class="zh" lang="zh-Hant">${esc(zh)}</span><small>${esc(py)}</small><button class="say" type="button" data-say="${k}" aria-label="Say ${esc(en)} in Mandarin">${ICON.speak}</button></div>`).join('');
  for (const f of FIELDS) { const el = document.getElementById('f-' + f); if (el && document.activeElement !== el) el.value = settings[f]; }
@@ -363,7 +392,7 @@ function detail(id) {
  openSheet(`${top}${photos ? `<div class="strip">${photos}</div>` : ''}<div class="sbody">
   <h2>${esc(i.title)}</h2>${i.zh ? `<div class="zh" lang="zh-Hant">${esc(i.zh)}</div>` : ''}<p class="why">${esc(i.why)}</p>${fanLine(id)}
   ${stampers(id).length ? `<p>${stampers(id).map(p => badge(p, 'sm')).join(' ')} Stamped by ${stampers(id).map(p => p.name).join(', ')}</p>` : ''}
-  ${i.closed && i.closed.length ? `<p class="note warn">Closed or not on: ${i.closed.map(d => dayOf(d).sh + ' ' + d).join(', ')}.</p>` : ''}${i.note ? `<p class="note">${esc(i.note)}</p>` : ''}
+  ${i.closed && i.closed.length ? `<p class="note warn">Closed or not on: ${i.closed.map(d => dayOf(d).sh + ' ' + d).join(', ')}.</p>` : ''}${i.note ? `<p class="note">${esc(i.note)}</p>` : ''}${i.book ? `<p class="note book"><b>Book ahead.</b> ${esc(i.book)}</p>` : ''}
   <div class="sacts"><button class="btn want" type="button" data-like="${esc(id)}" aria-pressed="${liked}">${ICON.heart}${liked ? 'I want this' : 'Want'}</button><button class="btn pri" type="button" data-pick="${esc(id)}">${w.length ? 'Move to another day' : 'Add to a day'}</button>
   <button class="btn stampit" type="button" data-stamp="${esc(id)}" aria-pressed="${!!stamped}">${ICON.stamp}${stamped ? 'Stamped' : 'Stamp it'}</button></div>
   <dl class="facts2">${rows.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join('')}</dl>
