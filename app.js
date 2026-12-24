@@ -289,10 +289,12 @@ async function loadWx() {
   localStorage.setItem('mcrae-wx', JSON.stringify({ t: Date.now(), d: WX }));
  } catch (e) { }
 }
+let WXF = null; get('data/weather.json').then(j => { WXF = j; renderDays(); const tw = $('#todayWx'); if (tw && ONTRIP) tw.innerHTML = wxLine(TODAY.slice(8)); }).catch(() => { });
 function wxLine(d) {
  const w = WX && WX[d];
+ if (!w && WXF && WXF.days && WXF.days[d]) { const f = WXF.days[d]; return `<span>${esc(f.t)}, ${f.lo} to ${f.hi}°C, up to ${f.p}% chance of rain</span>${f.p > 50 ? '<span>Bring umbrellas. Filter Explore by "Good if it rains".</span>' : ''}`; }
  return w ? `<span>${esc(WXC[w.c] || 'Mixed')}, ${w.lo} to ${w.hi}°C${w.p != null ? `, ${w.p}% chance of rain` : ''}</span>${w.p > 50 ? '<span>Bring umbrellas. Filter Explore by "Good if it rains".</span>' : ''}`
-  : '<span>Usually 14 to 19°C and damp in late December. The real forecast shows here from about Dec 10.</span>';
+  : TODAY >= '2026-12-10' ? '<span>Forecast not loading right now. Usually 12 to 19°C and damp in late December.</span>' : '<span>Usually 14 to 19°C and damp in late December. The real forecast shows here from about Dec 10.</span>';
 }
 
 /* ---------- passport ---------- */
