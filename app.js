@@ -14,7 +14,7 @@ const PEOPLE = [
  { id: 'callum', name: 'Callum', code: 'G', c: '#008659', line: 'Green line' }];
 const P = Object.fromEntries(PEOPLE.map(p => [p.id, p]));
 const DAYS = [{ d: '24', wd: 'Thursday', sh: 'Thu', tag: 'Arrive' }, { d: '25', wd: 'Friday', sh: 'Fri', tag: 'Christmas Day' },
- { d: '26', wd: 'Saturday', sh: 'Sat', tag: 'Fight night' }, { d: '27', wd: 'Sunday', sh: 'Sun', tag: 'Last full day' }, { d: '28', wd: 'Monday', sh: 'Mon', tag: 'Fly home' }];
+ { d: '26', wd: 'Saturday', sh: 'Sat', tag: 'Free day' }, { d: '27', wd: 'Sunday', sh: 'Sun', tag: 'Last full day' }, { d: '28', wd: 'Monday', sh: 'Mon', tag: 'Fly home' }];
 const DAYIDS = DAYS.map(x => x.d), dayOf = d => DAYS.find(x => x.d === d);
 const SLOTS = [['am', 'Morning', '9:30am'], ['pm', 'Afternoon', '1:30pm'], ['eve', 'Evening', '6:30pm']], SLOTNAME = Object.fromEntries(SLOTS);
 const SK = { morning: 'am', afternoon: 'pm', evening: 'eve' };
@@ -24,7 +24,7 @@ const GROUPS = [['Christmas', 'christmas'], ['Day trip', 'daytrip']];
 const INK = { Culture: '#c8231b', Christmas: '#c8231b', Food: '#4c3a9e', Pamper: '#11795a', 'Day trip': '#1f5fa8', 'Night out': '#4c3a9e', Sport: '#1f5fa8', Practical: '#4b5563' };
 const PIN = { Culture: '#c8231b', Christmas: '#e3002c', Food: '#4c3a9e', Pamper: '#11795a', 'Day trip': '#1f5fa8', 'Night out': '#18202c', Sport: '#f8b61c', Practical: '#7b8491' };
 const EFFORT = ['', 'Easy walking', 'Some stairs', 'Steep or long'];
-const FIELDS = ['arrFlight', 'arrTime', 'depFlight', 'depTime', 'fightTime', 'fightVenue', 'hotel', 'phone'];
+const FIELDS = ['arrFlight', 'arrTime', 'depFlight', 'depTime', 'hotel', 'phone'];
 const LS = 'mcrae-taipei-v3';
 const ICON = {
  heart: '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20.5s-7.5-4.6-9.3-9.2C1.5 8.1 3.6 4.5 7.2 4.5c2 0 3.4 1.1 4.8 2.8 1.4-1.7 2.8-2.8 4.8-2.8 3.6 0 5.7 3.6 4.5 6.8-1.8 4.6-9.3 9.2-9.3 9.2z" fill="none" stroke="currentColor" stroke-width="2"/></svg>',
@@ -51,7 +51,7 @@ const big = i => i.photos[0] ? i.photos[0].src : i.video ? `https://i.ytimg.com/
 const blankPlan = () => Object.fromEntries(DAYIDS.map(d => [d, { am: [], pm: [], eve: [] }]));
 function cleanDay(s) { const o = { am: [], pm: [], eve: [] }; if (!s || typeof s !== 'object') return o; for (const [k] of SLOTS) { const a = Array.isArray(s[k]) ? s[k] : []; o[k] = [...new Set(a.filter(id => typeof id === 'string' && byId[id]))].slice(0, 8); } return o; }
 const cleanPlan = p => { const o = blankPlan(); for (const d of DAYIDS) o[d] = cleanDay(p && p[d]); return o; };
-function cleanSettings(s) { const o = Object.fromEntries(FIELDS.map(f => [f, ''])); if (s && typeof s === 'object') for (const f of FIELDS) if (typeof s[f] === 'string') o[f] = s[f].slice(0, 120); for (const f of ['arrTime', 'depTime', 'fightTime']) if (!/^\d\d:\d\d$/.test(o[f])) o[f] = ''; return o; }
+function cleanSettings(s) { const o = Object.fromEntries(FIELDS.map(f => [f, ''])); if (s && typeof s === 'object') for (const f of FIELDS) if (typeof s[f] === 'string') o[f] = s[f].slice(0, 120); for (const f of ['arrTime', 'depTime']) if (!/^\d\d:\d\d$/.test(o[f])) o[f] = ''; return o; }
 function cleanProfile(p) {
  p = p && typeof p === 'object' ? p : {};
  const stamps = {}; if (p.stamps && typeof p.stamps === 'object') for (const [k, v] of Object.entries(p.stamps)) if (byId[k] && /^\d{4}-\d\d-\d\d$/.test(v)) stamps[k] = v;
@@ -80,7 +80,6 @@ function fixed(d) {
  const f = { am: [], pm: [], eve: [] }, blk = {};
  if (d === '24') { const t = settings.arrTime || '15:00', s = slotOf(t); f[s].push({ t: 'Land in Taipei', s: settings.arrTime ? [settings.arrFlight, 'lands ' + fmt(t)].filter(Boolean).join(', ') + '. About 90 min to the hotel.' : 'From Da Nang. Landing time to come.' }); for (const [k] of SLOTS) { if (k === s) break; blk[k] = 'Still travelling'; } }
  if (d === '25') f.eve.push({ t: 'Christmas dinner', s: 'Book a table. Look under Food.' });
- if (d === '26') { const s = settings.fightTime ? slotOf(settings.fightTime) : 'eve'; f[s].push({ t: "Callum's fight", s: [settings.fightVenue, settings.fightTime && 'starts ' + fmt(settings.fightTime)].filter(Boolean).join(', ') || 'Time and place to come.' }); }
  if (d === '28') { const t = settings.depTime || '13:00', lv = hhmm(mins(t) - 180), s = slotOf(lv); f[s].push({ t: 'Leave for the airport', s: (settings.depFlight ? settings.depFlight + ' ' : 'Flight ') + 'takes off ' + fmt(t) + '. Leave by ' + fmt(lv) + '.' + (settings.depTime ? '' : ' Time to come.') }); let after = false; for (const [k] of SLOTS) { if (after) blk[k] = 'Flying home'; if (k === s) after = true; } }
  return { f, blk };
 }
@@ -246,7 +245,7 @@ function checks(d, pl) {
   for (let a = 0; a < its.length - 1; a++) { const x = its[a], y = its[a + 1]; if (x.ll && y.ll && km(x.ll, y.ll) > 12) out.push(`${x.title} and ${y.title} are about ${Math.round(km(x.ll, y.ll))} km apart. That's a lot for one ${nm.toLowerCase()}.`); }
  }
  if (d === '24' && settings.arrTime === '' && all.some(([k]) => k !== 'eve')) out.push('Landing time is still unknown, so anything before the evening might not happen.');
- if (d === '26') { if (all.length > 3 || all.some(([, i]) => i.cat === 'daytrip')) out.push("Fight day. Keep it to a couple of easy things near the hotel so nobody's worn out for the fight."); }
+ if ((d === '26' || d === '27') && all.some(([, i]) => ['yangmingshan', 'xiaoyoukeng'].includes(i.id))) out.push('Cold wave this weekend. Yangmingshan is only about 5 to 8°C with showers, and roads up there can be restricted if it snows. Wrap up well, or stay lower down in Beitou.');
  if (d === '25' && day_.eve.length && f.eve.length) out.push('Christmas dinner is in the evening too. Leave room for it.');
  if ((d === '24' || d === '25') && day_.eve.includes('xinyi-xmas')) out.push('Xinyi on Christmas Eve and Christmas night is packed. Go before 6pm or after 9pm.');
  const bk = all.filter(([, i]) => i.book).map(([, i]) => i.title); if (bk.length) out.push('Needs booking: ' + bk.join(', ') + '. See Help, Book now.');
